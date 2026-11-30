@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29 13:35 ICT",
- "score": 6.1,
+ "updated": "2026-11-30 14:17 ICT",
+ "score": 6.0,
  "band": "LEAKING",
  "heat": {
-  "score": 3.1,
-  "count7d": 25,
+  "score": 2.4,
+  "count7d": 19,
   "weight": 0.15,
   "full": 80,
   "src": "https://news.google.com/search?q=%28%22AI+agent%22+OR+%22AI+model%22%29+%28rogue+OR+%22shutdown+resistance%22+OR+%22self-replicating%22+OR+escaped+OR+%22sandbox+escape%22+OR+%22loss+of+control%22%29+when%3A7d"
@@ -20,12 +20,12 @@
    },
    {
     "q": "Will a frontier model be found to have exfiltrated its weights and run an outside copy of itself before Q2 2027?",
-    "p": 0.154,
+    "p": 0.159,
     "url": "https://manifold.markets/JohnDavidPressman/will-a-frontier-model-be-found-to-h"
    },
    {
     "q": "Will there be an AI loss of control incident that causes over $100 million in damages in 2026?",
-    "p": 0.133,
+    "p": 0.129,
     "url": "https://manifold.markets/waterlilly/will-there-be-an-ai-loss-of-control"
    }
   ]

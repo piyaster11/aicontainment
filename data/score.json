@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-30 14:17 ICT",
- "score": 6.0,
- "band": "LEAKING",
+ "updated": "2026-12-01 22:12 ICT",
+ "score": 6.5,
+ "band": "BREACH",
  "heat": {
-  "score": 2.4,
-  "count7d": 19,
+  "score": 5.6,
+  "count7d": 45,
   "weight": 0.15,
   "full": 80,
   "src": "https://news.google.com/search?q=%28%22AI+agent%22+OR+%22AI+model%22%29+%28rogue+OR+%22shutdown+resistance%22+OR+%22self-replicating%22+OR+escaped+OR+%22sandbox+escape%22+OR+%22loss+of+control%22%29+when%3A7d"
  },
  "markets": {
-  "score": 3.4,
+  "score": 3.5,
   "weight": 0.15,
   "list": [
    {
@@ -25,7 +25,7 @@
    },
    {
     "q": "Will there be an AI loss of control incident that causes over $100 million in damages in 2026?",
-    "p": 0.129,
+    "p": 0.138,
     "url": "https://manifold.markets/waterlilly/will-there-be-an-ai-loss-of-control"
    }
   ]

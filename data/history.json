@@ -288,5 +288,10 @@
   "date": "2026-12-01",
   "score": 6.5,
   "backfill": false
+ },
+ {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "backfill": false
  }
 ]

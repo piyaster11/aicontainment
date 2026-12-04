@@ -1,23 +1,41 @@
 {
- "updated": "2026-12-03 03:54",
+ "updated": "2026-12-04 07:33",
  "items": [
   {
-   "t": "Aible Minimum Viable Agency(TM), Built on NVIDIA and Benchmarked Across Dell Technologies, HPE, and Independent Testing, Delivers 1,000 Times More Cost-Efficient AI Agents at Scale",
-   "src": "The Globe and Mail",
-   "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNRzZHV2dpY0lIN3QxWm0wUmRtT2hGRVpaMFV0aWdNYmZTdWVyMjdQODJEcE9xY3FWUktSak5qLVhRTzFhWHFEV0dTLTVjNkJpU3ZHOW9xMmxFZnhNcE9wRTctMVdnN0ZJVHlDVGtxOTFrQzRjODdkUzcwdklZVm1uVmhPTnVleVlrUUF5VHJmQ1lHcWhodU9TUnBDem14RGhpRU5uSndIWDByMnZ0Z2w0QnlYR0FzalRxZEM5SXo3aV9UTWlGbllXOG03dXpObmd0dXFmcVE1YnhrbXg1akY2NjNkeUswWEtBSC1rSEVVemhDM1FGN3laODM5V05ueXVJMlpkMEtCRF95SUd4WUk3M00tN0xmQzBNNXRiNkp6YUpLSFFwX3gyNlF3Z1l5T0NPcklVbFgxN3A1VVJ6ZnBCSVpDMFBrVW5LU1FYSGxLWXNqaDNoNjNUMDdTa1N4a08tenhKVi1oR0Z3U21jT25sR2l0WjZVMVVVUW9xbw?oc=5",
-   "date": "2026-12-02 20:19"
+   "t": "Anthropic's open Rust honeytokens stop 93% of AI agent sandbox escapes",
+   "src": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTGRoYmVlVjdPZFpYU1JnT3gzZ3lhSU5DLWRGMG92SC00TTVzLTFCMEtCeV9qbXRyVXRoZUFJRW9samExMmx6a0l5YVY5RnZ6M2Z6d1lXZGNqLXhtbGhhZ1plVUZ6TWVzUXR3NTcyNnA4NGtDbDl3bjdfZ2ZGbkxNWHZfcHp3Z1drcnY1cTM1cW1xd2s?oc=5",
+   "date": "2026-12-04 00:56"
+  },
+  {
+   "t": "Memcyco Launches Agent Visibility & Protection to Detect AI Agents and Expose Rogue Agents",
+   "src": "StreetInsider",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYlZVVkVJRHV5Mk9YRVd4R0E2bEJiUTZkYzdtVUx2c0pka0w1UmhHRFNvMVJYTmMzemdTaXdFdF9wM0l2X0dJclJUWFRFVmZXRVhMODc0YWRXMnA2NnRSVDhheVpxVWQ1RUpBUUZXR0h3NTRyakMzVk5lZWFSWElRSGNqZ1lVMjgxNmw2WGNLT1dXODNrYUd2NjJuc29sMElaNFBnSUhEaGJWTUxRVkl2S250OXFVWkExa1RiRmpBa29rTWdLaGZfdVNWY0U1cTFnN09IQy0wNXVxWG03Rmt5M0JFYTE1NGJwQjhxYVln?oc=5",
+   "date": "2026-12-03 22:29"
+  },
+  {
+   "t": "Will CRWD's Expanded NVIDIA Collaboration Drive AI Security Growth?",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVXVySDUxbTdrbk94bnRwaVBxRkY1ZXFxSHg0dUVvT2FxTmdBUHlsaE9PRkstYTdscl9BNE1YNE5oSG1DcUp0QUdFTTZWbXFxRU0tVVFSN1BHODNoS2RFaC1CQ01Yc3dnd2VJQXY4cVJjWjNVLUprRmFiV2tUenVObTdDTHZPclNLbEhESzdPbDgydmNnSTkxSFhVYnpfNkNNc3pCcXlYaFhiX3c2VW14VVd2QzMxR2h5SWVJeGNOMA?oc=5",
+   "date": "2026-12-03 20:39"
+  },
+  {
+   "t": "NIST published the script for rogue AI agents. What about the victims?",
+   "src": "TechRadar",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeUZsYmZwcGVLZ19ra1I3eXkycE5GQWIzU2FoMUxzSUItODluRUFmZGhibzVLTVJ0OTUxaFpXQm9mUk0zZC1GVEY5OUhYcVR0V01WR1ZKamduOTctaGFPVG5JSFJ1RFk4Y1Z5aXlHa2NjZk1sVS1qb1FEOWlGU0cybGRKajV4aU9kOVZ0VGlqQi1JN01OQTZ1Ymg2eEtjVk0?oc=5",
+   "date": "2026-12-03 16:57"
+  },
+  {
+   "t": "Perplexity caught a rogue AI hacker trying to steal its tokens after 48,000 requests in just 13 minutes",
+   "src": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQaE84a0NSdUNidnNZTGo0QUt1OEdUV005Rmc0VmlOeEJHWkszZE9aWHVlampDOWZ2cGFOUUp1SF9qZG5aXzExUVhPSU1RUUk2aDRIYWhncTl2M2xNLVlLQVB1Q3dyMVV2YkJ3WWpGSjc1YnRIR1R6M1BGRmtNVVFsUXk3WHhXVzdrUkRZa2ZaVkdKcFdjWVV2LXotUkdtQ2RKQjFTdzhrMGlRT195N0FweEw5TTM1cHlqSmFfeldOYVpFSkNHelNoTHN1N2xZbjh4Mk13ZExzRU1DNFEtSDc1cjRWclV0d3N4bklVUm1GQl9GTVdoQWkxcDR5ZGo3UEtOUGhR0gGDAkFVX3lxTFBoTzhrQ1J1Q2J2c1lMajRBS3U4R1RXTTlGZzRWaU54QkdaSzNkT1pYdWVqakM5ZnZwYU5RSnVIX2pkblpfMTFRWE9JTVFRSTZoNEhhaGdxOXYzbE0tWUtBUHVDd3IxVXZiQndZakZKNzVidEhHVHozUEZGa01VUWxReTdYeFdXN2tSRFlrZlpWR0pwV2NZVXYtei1SR21DZEpCMVN3OGswaVFPX3k3QXB4TDlNMzVweWpKYV96V05hWkVKQ0d6U2hMc3U3bFluOHgyTXdkTHNFTUM0US1INzVyNFZyVXR3c3huSVVSbUZCX0ZNV2hBaTFwNHlkajdQS05QaFE?oc=5",
+   "date": "2026-12-03 10:09"
   },
   {
    "t": "Technology experts weigh in on self-replicating AI running on devices",
    "src": "Northeastern Global News",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMFNwMlBObEhNWGVKN091QkZiT1ljanRxOHozZTZ5RHNEd2lvbG00MEFpMTR5RHRGaUlySDNqdVQ1ZkI0UzgtdTJ3aU1pZExDY1lUQ0pmZ2k3anhoZmlYLWJNbUtJRGtIbkxueUN5Sll2SmFURU1QQlB4ekc?oc=5",
    "date": "2026-12-02 08:17"
-  },
-  {
-   "t": "'Rogue' AI agent went haywire at tech company. The CEO is still 'bullish' on the technology",
-   "src": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFFmb1kzMDlmOVBhcXh6aWJtd3c0WDdxaDFfQ05tdVJBZHJNRlFLSG1RYTRnb0N1a1d2SlQxbFJjYkRkQWJMUGhDYktmemhTVGFCSzQ3bHZURmZwMmpCbHI1MkhhQ3AwS3BKcE9mblhBVnNfWDRnVVBIX0tmMkJ6MVVOcnR1cXJmZWJJWThwSElKZUI4SmpLUnJLSdIBoAFBVV95cUxPMXFLMjFFOWJkUzlyTmJILWZ3UjhfdEZ2OXlzbGJEZVJwaklnc3dRZzQ4SV9lUDJBc0YxdjY0Z2xTaXNCV1VEcE85Q3BMVVY4Y2lFXzU5Wks0ZXB4c19rVG9TaTZNLUxqSkF2a002akx6ejFHbXVVOGRzc1c0UDZraXNaTzgtWmRzamFldi1zYU02ay1zRUN2X19qS005enZm?oc=5",
-   "date": "2026-12-02 02:34"
   },
   {
    "t": "Banks warn customers: You could be responsible for rogue AI",
@@ -34,7 +52,7 @@
   {
    "t": "[Big read] As AI agents go rogue, businesses must manage risks rather than retreat",
    "src": "联合早报",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdmpBUXd6cVdtRTdJRGdkYXZ0eXFEclQwNkwxZHJLNVNUZ3l2MlpjMThnUlZJNFNPTzVXN3plREtIeDJDTUQ2YjNiamt3c1FGblB3WHdTa1hoV0ZQazhDbjZLdUxVNmswYk1sQ1pDdy1Pc2Nxalg5S3c5Z3h5Y2tPQ3Nac3hCTU5PcG1tcXNNZXFsejNQX0tFWGxzM0tvRV9BM2FFMzZKX3pfNW43NHpoS0dpNHRpTW05NDNBdUx3U2ROQ2taMFZUWjVrS2xKZWpvckpObXBMdENZcExKZy15djZfNnE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTnE5MC1wcXlpSTF1VjNZQ2RtTC1Qc25WeVUzYXVNc3NhZ09kdWFVNG9IMDY2UEZxRUlVWWIzYXM1c0pSTHlRU1FDSlN2eDV1NXY0TkEyOHNOd3ByVHhZeUlpbEVGR1RmR2F2bUlRWXMzb05fMjU3a0RnS0RBTUQwQnpKWHAtcEhvWWEwSGZ3ZTFfUkh3ekJSRGk5eFBLNkswZWhTOG5BVVFXZXFQaUxWcEdocTNfM2JTMFE?oc=5",
    "date": "2026-12-01 19:00"
   },
   {
@@ -44,28 +62,10 @@
    "date": "2026-12-01 17:27"
   },
   {
-   "t": "Cert-In wants rogue agents reported in 6 hours, but most companies aren't ready",
-   "src": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDd6ZU40VFpuWUdOU19jbmVma295cEN5RGNWVDhveVRadjRfZlo0c0x6a01PaVJlMEN6Zm5zcXJiMTctVVZoSVVCZWZUaTF4bmhKYVU5aXJ2UnFMa3MxbHBmZ2RVUHBneEQxNnIyRHRQUDJwZ3F3RnU1UHBJUXU3eHp6RHJSaDNqNW11Q2x0a1dSb0I0blVnUWRyTW80cFltT2pOQWJuQU1ZTmo2OTJrMEpBTm9jVW9xYnRYQm1Oa05OenpoRTVmME1RUdIB0AFBVV95cUxOV1Rqclc2MWJNaFAtb1dGSm5BQVg5WWQxajVWdUNQMTFnSlo1bkl6WGNQamFnUTZzTGs2NUM5QVBoMU5CRFFKZDFHaWxhUDZpX01lX1E5cWdnNmhyNk9LaW5KRHNNel9SVVhaa3NQUXh3eDA1VjBNRXZoTWZVaDJLVFlGWHJib010RzF2WU1leGZHUUJXZWpRczJrYnpCbExlY25pMUc3QklMY0UxYXZwQXlZQ1hDTjE1bkpRYjQzVktEekpfZHRtOWJCS0lkdDZG?oc=5",
-   "date": "2026-12-01 13:52"
-  },
-  {
-   "t": "Clinton Says U.S. Not Stepping Up on AI Guardrails",
-   "src": "Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNUUybzdEaVFpTWdIdm5vbXpTc1ZsZFhxTU1Uc1d0Si16eHNCdS1MaUNRRXBxd1B4d2I1LXNLQWpUbEw5Vm1vOTI2NjMyU0dDSlBjdE1GdktMOHo5dm9adUE1WWdseWRkSXN4QXhtV09BVWVYNzF5c0o3bWh2elV0NzgtZ3N4REh6R0VxVENrYkZHdldmb19pY29TZktoZw?oc=5",
-   "date": "2026-12-01 11:21"
-  },
-  {
    "t": "Anthropic unveils Siren test for AI agent misbehaviour",
    "src": "TechGig",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMVhHZ3RjM25RRjFXeDZoME82dUNOdWFVQWFqXzVqbm5qSmhrdWJ2bm5zSGNuT21rZlJTaUtmY3ZRc3p6RFkxZjVVOEVUc1pWdjdRblV2akluUHQ2QnVPSmgwRWktZ3hhUjJ5c0dZLXljNUExVXdxZEw0amY3N3hLazFacklQeGtMcVN1RF9oRll4TzlIOHlmUWFqejBteTJIV2ozQjFkaFJYcVNyX3FHRHB3MEhGZngtNjhwdU1DUU8yWlhBRlhnd2hFMGpTVnA2emfSAZwBQVVfeXFMTjJWQnpINEQwUGtOcl9GZ2lPVk5yMTFDNGFjTl9jQmllOW5GV0tuVjN1QjUtcnFPMDRJVTNwQ3lndXlPN180Zkl1YVFxN1B1N3JnTDM5cEpvek1YYzdJUkdmelVMUHM4TEFNb3ZCc1JGbmU0RkF1TzJUTC1rbHZjWjNnYkI2eURSVVhpTXlZMUh4bVlFMlB4TmFJUEMt?oc=5",
-   "date": "2026-12-01 10:02"
-  },
-  {
-   "t": "AI insurance risks: Coverage and claims when AI goes rogue",
-   "src": "Browne Jacobson",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qSG9hSUltcTd5bmtwclM1VFFtbDEzd05HSy1NQUFHNnNVQi1GYktoMWl1em5ial9vZ0h2MDdtekJENTNOcHdGck5XRDVoenZqcFNsVUI3M3QtNTFDM18xcUcyV0JsQXowRzdnX3YxVi1sR1Utb25Vc3d3NGFTaWc?oc=5",
-   "date": "2026-11-30 21:23"
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRWo0Nzh2UVJuNG52SVlyenNWYmJIT2d1RWdZSlVJaTRYUXJIRDRHellVYjgyLXhfaXJKNDBtbGJqeXBvdTlGU3duUExpTHY2bzBuUFU1VEY3ZDdaTm1JOGtPOXFBQXBIOUc1c1VqN0R0SmpOSkxHZGhoSzFvU3NocHdJV0MyV1NBNldQYnE2b1RnMUMzMkRv0gGcAUFVX3lxTE4yVkJ6SDREMFBrTnJfRmdpT1ZOcjExQzRhY05fY0JpZTluRldLblYzdUI1LXJxTzA0SVUzcEN5Z3V5TzdfNGZJdWFRcTdQdTdyZ0wzOXBKb3pNWGM3SVJHZnpVTFBzOExBTW92QnNSRm5lNEZBdU8yVEwta2x2Y1ozZ2JCNnlEUlVYaU15WTFIeG1ZRTJQeE5hSVBDLQ?oc=5",
+   "date": "2026-12-01 10:08"
   },
   {
    "t": "Only 17.5% can automatically stop rogue AI agents: Is enterprise incident response too slow for autonomous threats?",
@@ -80,16 +80,16 @@
    "date": "2026-11-30 16:22"
   },
   {
-   "t": "Google’s ‘Rogue AI Agent’ Rumor, Checked: 2 of 8 Confirmed",
-   "src": "FourWeekMBA",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1lvTVotZ0trUl95MjloUzBlaEstWlVCVUlDdkN3aWtDODkwaHp3NnMzM1FKMlYzMWJiSTM1UGhDZWlHTTA3Wm1BNDdHSGxCZjdnUVRQQlZOUHNXQktEVU5naXV2LW5pY0d6SWJxazlLR0U2VDYwZkR3dDhMVXRFV3J5eThwN2h1?oc=5",
-   "date": "2026-11-29 20:03"
+   "t": "AI agent orders pizza with no bank card in UK first",
+   "src": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVk2bmR2aWFwM0hjZFZIWWItNU1BZlA2ZVVmd0U2cDRtSUpMb2JoTWp0SFp3T1lIZEFIT29vRGpUeE5BS2JjZnF3OHlwTWZGNWFtUlk3WDlLMEF2Vk5xUS1NNmpIaVBLSVdtYTIxWkpkbEZ1R2NPbzctWmoyemNjSFBQTQ?oc=5",
+   "date": "2026-11-28 17:26"
   },
   {
-   "t": "Red Two brings Rogue Leader to PC without the original source code",
-   "src": "Foro3D",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYmlKaWdRTFVobVlmZ2lhclNUOFBUcWVRS1BFQVNmTzNWalVYaUhIN1JndVZSMVpaN2tkUXpmSldlc0xfLUJtWVFrdm15MXEyYmswYUZMWDR3OGs0eUxBNnE5N1NDNWlvYmVCLUVDWUpSTDE5RmhGcTIwTnpEdzJJWVQ1ZG9LQUxrS0FrLXB2bS1Qa2ZzUlRpZll0Wl9sR1owaEozczh3?oc=5",
-   "date": "2026-11-29 18:41"
+   "t": "Stop Rogue AI Act Would Direct NIST to Standardize AI Agent Discovery",
+   "src": "CASRAI",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVXVRUFZrYVNfMTlFX1RFbXB5aGRhUVh1RWN0TjZaQkNCTGZvalFON1Q0N2N6bC1xRU5sQlJRdkhFamYyUzAyaUZnbkp4NDB5NU5jbEY0dVEyWERxVmlRc01Wa3I1UnVHMTZ3Q1pTY3h4V0xvaGNuZnJvWHhDdi1remVR?oc=5",
+   "date": "2026-11-27 23:51"
   }
  ]
 }

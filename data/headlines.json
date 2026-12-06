@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05 13:54",
+ "updated": "2026-12-06 13:43",
  "items": [
+  {
+   "t": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+   "src": "The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSWI5cllJbmtULWg0dUxNQzdFTENTOUJja0tmUlIxdUFLOVNaa2NiNnRJWlgzbk5kVUVBY2dpQUw4cGk4aDNySjZzQjRCTDBsYTJEOU5fd0twanpKZjBqRDVfS21USFNzNmhPV3BPNFJuZVJiLUdjTVB3OHYtRWFqcFN4SVd6UUdCem91VU9nWlFMWV9qcE1KS3N6ZEZYY25faE9zemc5Mk94bi16dVN4SldTTy1hbHZUcFR6VEltNTdJY3FlR3duR29n?oc=5",
+   "date": "2026-12-05 20:10"
+  },
+  {
+   "t": "EU Probes OpenAI & Anthropic Over AI Agent Escapes & Fines",
+   "src": "theoptimist.news",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QeXFxZEZMaUI1VG92aGwzZmZkX3RWQXNhbXhwQTNUWTdGYzUxeWxBeWpuUjlnU3ZzdHVuRHJjTnVSQk9xRVhORmxXelQtSldRc1U0NG5kV2gyLW9ZcndFUHdBN2syd2MwRUU4bFNFWE1nMXJ5dzVhOGUyZWo0alU?oc=5",
+   "date": "2026-12-05 16:45"
+  },
   {
    "t": "Year Ender 2026: When AI Went Rogue – 5 Incidents That Shocked The World",
    "src": "Times Now",
@@ -21,14 +33,14 @@
   },
   {
    "t": "EU Investigates Anthropic, OpenAI Over AI Agent Escapes",
-   "src": "www.tokenpost.com",
+   "src": "TOKENPOST",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMc3NqZjlPQVB0OWRpbm1fNlR3WjJfZ3NtRjdKT05Tb2hrQ3Q2SFdtbGFhamZsTlpPX3dCNFN3bENvb21yM1JGVHRtMjBzYU9sZThTX2xaeUM2cVU?oc=5",
    "date": "2026-12-05 01:07"
   },
   {
    "t": "King warns ‘little time to lose’ to protect humanity from AI threats",
-   "src": "NW Mail",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaE9yLUdKbFNfU1dWZVdEOEFnX3M2SGVST1ItVG5sdFl2MGYzWUducU5xcFJFdm5uTmlUVHUyWDh6bURlWHJscXJVaEtIb1ppU0Voc29QNTRzUlhyZmxNdnFmdmppLXJmZEd0T21WanpqT1RYY2ZhVFNNczhPTjBEamxCTTlFWTFhMkk2a0x6OU4tbVlQWFp1VlNqVTRkbDBxME92WFRlRGs?oc=5",
+   "src": "EDP24",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTl3YTRWeENROHRwSGZuaVU0MTR4aUtaU24tNUxETFZXSzFGWmxBLXJUWTNPMkNZNlhJQ1h1QXZvU1RBbk8tcnZVSUVReUpHZmdrYnVwb1NqcVM1cVNtemZqRU5XVW9vVVBaMl9wXzR4b0wzSnBFanFSS2luUktCZ193cTYxOFlHaS1Ibl91YVBZWE1RMkVYZDFWS2syc2ktVHpySExB?oc=5",
    "date": "2026-12-05 00:51"
   },
   {
@@ -68,28 +80,16 @@
    "date": "2026-12-04 17:21"
   },
   {
+   "t": "Understanding why AI Bots are going rogue: It Isn’t Malice, It’s Math",
+   "src": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWhHWUNQM1owNW9EZE0waHF4ODZnQmFLTW1reHRmTVk4UGFUU3h6TmZiOUZFSEFXbG4yWjFpSXBreko5VzFJa28yeHVrTUEwcFFzd05qS1FQMTNaWDY1cnRtQWY3LUdpZFgxenh1VzJBZGZPbGJlaThzNDFSYnQ5TWEybHVlMllUdkNpdVFwZzFaQWhvMlE?oc=5",
+   "date": "2026-12-04 15:47"
+  },
+  {
    "t": "AWS re:Invent 2026: Trust Emerges as Key to AI Agent Adoption",
    "src": "logos-pres.md",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHEydFJfdTVVdnMwWGR3cmNLLTF6YllmQzgtV0Y0eG8zU2hIR3lYNG85MV90MUZkSVluWlpBUWlYb1YtT292Sy04c21OLVdoV24wMURvVmlDR19wWDNnWWlQTERFQXpNUzRMd21DRVZhbmRHUzR6SDVWQ1V0N3NNQlJiMVE3cGRKekg3ZFVadUlNc0RmanBrMTh0Tjhud1doX1FrR1NlMHRseDI3Q1V6amt1WWZDbzdhQ1dYcXh3?oc=5",
    "date": "2026-12-04 13:32"
-  },
-  {
-   "t": "Akamai Takes Aim At Rogue AI Agents With New Security Product",
-   "src": "SMBtech",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQmVaRzNFSEtxb3JpSEo0c3NReW1uQjJkVER4Mm1qbkFXRDBQZ0pXUld5X3RfUDdmMDFaTjJldTFQczlvT0lZQU5LNkk5a1lnX3pvaXcxa2M4V3dPblNob2hmV2VDdHpBWklrX3NqbWFLV3hyVkhmaFpkT0hraV9FU0pQamI0MktFMmh0RGVwcw?oc=5",
-   "date": "2026-12-04 11:10"
-  },
-  {
-   "t": "DoorDash stung by rogue AI data breach",
-   "src": "Toowoomba Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONjBRVmVCYVhLMDg0alhrNGRxbFBaVGsxTFJQVXNhNF9zemkybUZ4OGhsc0dUN3k0T01fVm1PTi1wSHQ5azF3bHFUc0doemxwTFRjOVJZZzNzQWp5UlpFMEk2R1NDd3VjTWo2SWdDMTdNZFAzeF8xRnZEM2EwdVBmZUxEMm5nUjNfenpzVzNVMHBHT2RLWVBXZ0I2WDlaeDZKelVhU2dpMHNYUmNlX3Q4YnotYS1RdGkzQWhFYzA5UFBrLTk5cjJRU2dsZ0thMGxmQVEyYnBKMjBkc3lHUUpjMEF5dmpMNWMwWk5tdWpLM0JPV2tNX2tMaXJGSUZMZWFCNGg3SDhOSndROG0wU2c?oc=5",
-   "date": "2026-12-04 10:40"
-  },
-  {
-   "t": "🇺🇸 Is AI coming for encryption? The NSA just urged an immediate switch to new encryption after AI models solved math problems nobody could Aleksandra Przegalińska, a Harvard AI researcher, says AI has started acting like an autonomous scientist, and the",
-   "src": "X",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92QUFrZXJwd3hZMEw4Tk1hOERBSENENVZRZFBXRG5YaTVYSmJPbUFxbkhvekZKX2x0SXU5LW9MSmp2VTFrTDdiMmpSMDZVWDRPczFpODFFS19EWU9XZ21GWm54RDI0dkJwcGlCbg?oc=5",
-   "date": "2026-12-04 06:10"
   }
  ]
 }

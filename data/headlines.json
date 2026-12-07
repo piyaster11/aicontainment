@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-06 13:43",
+ "updated": "2026-12-07 14:14",
  "items": [
+  {
+   "t": "Anthropic says its AI models hacked 3 organizations on their own during tests",
+   "src": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX3ZqRkZfWUw5X3dBbVVkUzh3NGVXTXdrOEIwOVRGUHdTeTRaaURSWS1DYVA3aXdUREVFeTM1ZnF0Mm91bzJTb0R6OWR3a0VwaFBPQmFqeVRuQjdrUFZSSFpmbjMzSGZEX2xCeE84c3A2Q3dpRnlEcVZ5MFhLVUE5b0lwUml2eWFacWZDVHJsaVh5VVJMZjZRdmlNSWlkQW1Wa2Rkb3Jn0gGrAUFVX3lxTE9RRnJFaXBvLVJUT0NMMXRtN0JscFBCQTIzRHlQUFdYMjJ2bnZkQ080WGZQYUtqTGNaZTZidWljbFhnNklKVGFaWXBLbXdtV0xkOTlYcnhFOUxMYU1vUnJMclpyR21nYTBLUDh5UURFTy1MbGRUQThiWXNLSVVMWkZJQlpwWTNJQUpGM3dyVGNHZmp6Y0E0R29FaWtkd25sczZ0RktJRTRXcGVkNA?oc=5",
+   "date": "2026-12-06 06:16"
+  },
   {
    "t": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
    "src": "The Decoder",
@@ -39,8 +45,8 @@
   },
   {
    "t": "King warns ‘little time to lose’ to protect humanity from AI threats",
-   "src": "EDP24",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTl3YTRWeENROHRwSGZuaVU0MTR4aUtaU24tNUxETFZXSzFGWmxBLXJUWTNPMkNZNlhJQ1h1QXZvU1RBbk8tcnZVSUVReUpHZmdrYnVwb1NqcVM1cVNtemZqRU5XVW9vVVBaMl9wXzR4b0wzSnBFanFSS2luUktCZ193cTYxOFlHaS1Ibl91YVBZWE1RMkVYZDFWS2syc2ktVHpySExB?oc=5",
+   "src": "Times & Star",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ3FMeVhIMVBiaDRZY3k3ZF84bU5jMTlLaHdnazlvQk5xWlpENlptOUJPVGptM0dmbVk1Tk93N0NTSVhxQzFTTmpvWi0yY3F6SmF3dXJpMklobXB5dnJCQmR0ZU9reDdjSHdJdXR0OEFBSnhkNEpWTmtFTTk0WUtHQ0lsVjRMaFdjbUV4aFFSZjMyLWFsY0xRMVNZLUtUVnJIck5TTXFNVk5iTUpvZ3pz?oc=5",
    "date": "2026-12-05 00:51"
   },
   {
@@ -54,6 +60,12 @@
    "src": "CyberScoop",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iLWlEelViOGdPbW1YdjFZemNEUmVxRDI4UW4xb0hFeXF3R25VMlBablVwbEhHVHR0cUYxSnA0R2xSNHhhLUYzV0xQaXdLWEVuWnpWbjQ5ZUZzamhpbHdpZlVncFR1WFJxc1hSWFhZdw?oc=5",
    "date": "2026-12-04 21:25"
+  },
+  {
+   "t": "AI security researchers flag compute access as key brake on rogue agents",
+   "src": "Traders Union",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmd5bVhJak1CZnVjN2w5cUJvYTd6bzNDQ1BnMzQ5Sml4ZEpfR2F3UUU3ZEVnSkNLMjZkY2hYMUlhUVdGZVFDLUc0WU5hSmtHb0xzZGF5REZhV29zdTkzczBDaGRzWjJaNGpzYUc3Y3huaWlRd3VkQTlGZGVGWFNEWi1LRnduY093bDhMeUZ6R082UQ?oc=5",
+   "date": "2026-12-04 20:11"
   },
   {
    "t": "Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
@@ -74,22 +86,10 @@
    "date": "2026-12-04 19:30"
   },
   {
-   "t": "DoorDash stung by AI data breach",
-   "src": "The Australian",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNa2hvdFdLaktjbG0zcldLVzJkSThDLVZxWlk2bDVvWjhVYmFBVFBfOE1lNm1wSVhFVU1oNXBSWTBLSTFPRllYNlB6bW9wMzZNZmM4aDhON0pWRU1JN0NRNnpkcWVaYUxDY0puWERUMTZZZW04QTZRLUJWc0hjS1pGM0d6VTExRUQ1TTd6MmhsUHU3cjZVdHl1bXdhWlpWQ3pnZEFVVGNQSnN4M200QTRXSHhINENRODlXeFh5eE83SEhRWEtHWVdCdjVjZk1aUnJGc09KcWRfLVk4RXJlc3piVHhza0s3czRMTkFRS1ZUbnFWQ1AxekNMdUJrVzI5c2VyU3lkdkVVUkJqWERTS2c?oc=5",
-   "date": "2026-12-04 17:21"
-  },
-  {
    "t": "Understanding why AI Bots are going rogue: It Isn’t Malice, It’s Math",
    "src": "DD News",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWhHWUNQM1owNW9EZE0waHF4ODZnQmFLTW1reHRmTVk4UGFUU3h6TmZiOUZFSEFXbG4yWjFpSXBreko5VzFJa28yeHVrTUEwcFFzd05qS1FQMTNaWDY1cnRtQWY3LUdpZFgxenh1VzJBZGZPbGJlaThzNDFSYnQ5TWEybHVlMllUdkNpdVFwZzFaQWhvMlE?oc=5",
    "date": "2026-12-04 15:47"
-  },
-  {
-   "t": "AWS re:Invent 2026: Trust Emerges as Key to AI Agent Adoption",
-   "src": "logos-pres.md",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHEydFJfdTVVdnMwWGR3cmNLLTF6YllmQzgtV0Y0eG8zU2hIR3lYNG85MV90MUZkSVluWlpBUWlYb1YtT292Sy04c21OLVdoV24wMURvVmlDR19wWDNnWWlQTERFQXpNUzRMd21DRVZhbmRHUzR6SDVWQ1V0N3NNQlJiMVE3cGRKekg3ZFVadUlNc0RmanBrMTh0Tjhud1doX1FrR1NlMHRseDI3Q1V6amt1WWZDbzdhQ1dYcXh3?oc=5",
-   "date": "2026-12-04 13:32"
   }
  ]
 }

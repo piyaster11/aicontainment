@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06 13:43 ICT",
+ "updated": "2026-12-07 14:14 ICT",
  "score": 6.5,
  "band": "BREACH",
  "heat": {
-  "score": 6.0,
-  "count7d": 48,
+  "score": 5.8,
+  "count7d": 46,
   "weight": 0.15,
   "full": 80,
   "src": "https://news.google.com/search?q=%28%22AI+agent%22+OR+%22AI+model%22%29+%28rogue+OR+%22shutdown+resistance%22+OR+%22self-replicating%22+OR+escaped+OR+%22sandbox+escape%22+OR+%22loss+of+control%22%29+when%3A7d"

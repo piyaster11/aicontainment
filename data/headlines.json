@@ -1,11 +1,83 @@
 {
- "updated": "2026-12-07 14:14",
+ "updated": "2026-12-08 17:27",
  "items": [
+  {
+   "t": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+   "src": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5",
+   "date": "2026-12-08 17:01"
+  },
+  {
+   "t": "The Best AI Model? Ask Me Again Next Week.",
+   "src": "Innovation & Tech Today",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpNkpaUFBPNXlWTEFucFVhQ1ByaHlFRWw5RXNXV2Q3ZlJXck1DTDVfSnlYT0d0QnpuMTA2V2VQNFJuTTUyTmNwdVV3cVNLRmlOWUxyNXdQTDJ3TGQ0VXNtVURnTk41YkdoaDlHUFJZS3BYdURjOVE?oc=5",
+   "date": "2026-12-08 12:03"
+  },
+  {
+   "t": "If systems go rogue, everyone in AI chain to be made accountable",
+   "src": "Communications Today",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTm8tVV9qNHRiYUc1VVpkRFhQSF9CVENCemlCZjlKVy1xVUtSc2E4WG5yTXFVSzYwWkpudDlRWE1sdVZvWHFfUnRxWTZzRzRGcDU3YXZOcWROQ29RYXRObkZyWnBFa2lDSHlTLW5QTGh6bC1FTG5oX3FMLUR5X2pSdzJZaldyUWhTM1Z4bXZHWTY3WFpCVVRVbjhRZndxOEk5dGM3dw?oc=5",
+   "date": "2026-12-08 10:30"
+  },
+  {
+   "t": "JPMorgan Chase Talks AI Agent Card Payments",
+   "src": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM1FFR1l1MDRXWlNyZmhkTlQwRVc3SXFRWm0wRG8yRmMwdlhDTlhDc2lCc0NPSHFoSXY3OE1yT29FaU81dnc2QVd1Q1lWMk0wQW02bGZHcGNJcTNka1BLQXA5MmNtblRWWGg0ZTN2RTBITVUtRVQzTzJyeVRoT1VIMVZ0SHZZZw?oc=5",
+   "date": "2026-12-08 10:25"
+  },
+  {
+   "t": "Chinese firms delay AI releases over cybersecurity concerns: Media",
+   "src": "The Straits Times",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVy1OWVNtam5DRUdQMHpWYUxSUS1tREEyWDJJZDhNQVRTaE1QZlNfdW93cTBlNlJ3TmVwNk5wSjZuaENPUVJwa3RUbUNaVDhnOHV3UFJaaGVPS2NlM0JqNm5tYUl5YUpMNVVueGRFbVB4NWxDWF8xRWl0eVIyTVUxVld0UEpOeGNmTjlTVmlzRk91UDhpcTl0djluNU53YTRucXk4Y2haOUo1WG9XVFdJ?oc=5",
+   "date": "2026-12-08 06:33"
+  },
+  {
+   "t": "Regulators Balk as Banks Shift AI Agent Liability to Consumers",
+   "src": "PaymentsJournal",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSVV6OW9qZk1sY1hWVEQ3cWRsTkxDNjZJSlBuSVpyVmNJTDVoQU12eWFXTjlOQklJeUF0QVkyTXBTWWVoSVpxSEFMTFdDODlWZnNIV3R1UXZoa1pIWTZPX25WZmJBbDFfYk91cWhWRndSclVydnVibW02WWlxcEtYdFdWSGxoZERnU1ZsNDFUcnFRSHl0bnFrWGowZ9IBoAFBVV95cUxOM1ZIMF9vWkgxckRDRUh3VkoydElOU1Z5azlvNVFxelBCWjRBMFB4RXl6R2l3S2twdzVNREE5N2M4bG0wZ0drTWxuVEpTa1NDdnJkWHdPb2dQeDlqemp4UnkwRmhMMTJQZVc0YzJSNkM0c1RTdFpTWVc2VWtMemktWmRlc2NNRXZhLVJlSmMzSmQzcXdUVFNxUFRydzBobjNL?oc=5",
+   "date": "2026-12-08 01:05"
+  },
+  {
+   "t": "Govt likely to propose end-to-end accountability if AI goes rogue",
+   "src": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdWdndWN2aU9zWExPVnh5Y3dCTjY5TGhPUG1MdEh4MVFkX0NDNDJlT2FKN0s5MDJhVlRvMFFqWlhWeG11X21sSWRmMl9hZTlCb2tPTFdTaDFRWDZqOS15eW1zblFiX0hkWjVCYkFRQ0xVUzhWU1IxbWFMZ08xa2lCTUwzMXhKV1cwYmdsei01WGFyY3M5bUZOSzNwc0VneFlLYm5IdU02eDZ1N1dJNDhNMEU0dktQaV90bVlUeS1la1JoOEN3a210SmFPWmM1WlQ4RUp6Nkdma9IB3AFBVV95cUxOU2I3ckJiTzZwZTBDU0NNY2pDRy1sMEVqS09senlsQmNIcGRYMXhtb2ZCQ3dMX1NqOS1SdzF2Y2VqbVM0UllUTVBqZktsekhyS2wzWmtkZ3VmdFBfM2c2N3lWTGkyTHhPSG1BT1k0aks5b0dWR1FNNktlZmhSd2ltc293Q3dJQVJIM0FXTUNLT2FLY0NrczFkMmVfTk15Y0tINklaQmFaY3NwZ0lMZlNMdEdPdVVOWU9jTWQxTzRqOWZ3S2FTOHZGRDljblZvTW1WZzktYWlhMFdUZ2hl?oc=5",
+   "date": "2026-12-08 00:52"
+  },
+  {
+   "t": "Five Steps to Stop AI Agents Going Rogue",
+   "src": "Cybersecurity Insiders",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEFDZHUxM1NnWnRYZnpSNS1ZeXV3ek8xWEc0RnhzV0JRbEViMDFXTWRULWczUlMwaldOSUp1WGRDWENnNzE3U1o5RXF3OXNtcFd3ZFAzUllsQWdvTEZkTTFNQmFzVkhQRG8wSmt0WS1iVmctNjdEd0N2SGpZNW1odlZ6S0U4dkk?oc=5",
+   "date": "2026-12-07 21:27"
+  },
+  {
+   "t": "California Sets Sights High on New AI Safety, Liability Rules",
+   "src": "Bloomberg Government News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQjY1TlhudEowX1o0TU11b3M2ejNJSHJsNFl0WG9HUEdERVZacG43cnl3WkRMRWZOMmhyOWh0azhzRVlUaDUtMkloMzVEWjNRUmM4Z3VMUVZFSDJzSUxoQWVsdmlHbTJRVlFUdVpyOFBvZGlTcmdQSktVaG1qcHRLWUtxWXFGNG1KMTVmWUlrU0tDSjNrSmVSTUx4Y0VRWG9XNUt1VUNEb0xQbjhm?oc=5",
+   "date": "2026-12-07 17:00"
+  },
+  {
+   "t": "EU Prepares OpenAI And Anthropic Probes Over AI Agent Breaches",
+   "src": "Dataconomy",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbTRiQS10Y0ljQnhZUE5uT1Jkd2VOaWozT2lkMnBkdUhmR1NqeXFncDREWGpPRlAyalR3ZzVNaGdwLW5GaU5nZ1pOcE5ITm80TFZLS1FsX2ljcklyMGlHNENkaEZFdnpodHpfWjJ4LW11bkxSTTF3czZVRVppQkE3ZWZsVVZIeF9TUzJEWXdhUENtdw?oc=5",
+   "date": "2026-12-07 14:31"
+  },
+  {
+   "t": "AI attacks force banks to rethink the human in the loop",
+   "src": "Capital Brief",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLWFvX00tM05wUTlBUFVwM2Nac3Ytd1cza3BwRTFJTmtDNU5scF9VczY1ZE5DdXZFdEZwcVZJS19sY2RrV1RIVXlGUlNTek42UW1wX01wSWRlUGt4SXd6ZGJDcjMzcmJtSEI3NjV4c1NqaG5Ja01HWllUemo3ZUVnanNySF9GR3lOWjVJN1o0SHVCYkZOTENNZ1hFenR2bnZnN2FUQzFCbjVWTDdRWWZ2NDV4dmZpWkU1MS12QXh1aTJLbnhKVHVaRHRB?oc=5",
+   "date": "2026-12-07 08:25"
+  },
   {
    "t": "Anthropic says its AI models hacked 3 organizations on their own during tests",
    "src": "ABC News - Breaking News, Latest News and Videos",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX3ZqRkZfWUw5X3dBbVVkUzh3NGVXTXdrOEIwOVRGUHdTeTRaaURSWS1DYVA3aXdUREVFeTM1ZnF0Mm91bzJTb0R6OWR3a0VwaFBPQmFqeVRuQjdrUFZSSFpmbjMzSGZEX2xCeE84c3A2Q3dpRnlEcVZ5MFhLVUE5b0lwUml2eWFacWZDVHJsaVh5VVJMZjZRdmlNSWlkQW1Wa2Rkb3Jn0gGrAUFVX3lxTE9RRnJFaXBvLVJUT0NMMXRtN0JscFBCQTIzRHlQUFdYMjJ2bnZkQ080WGZQYUtqTGNaZTZidWljbFhnNklKVGFaWXBLbXdtV0xkOTlYcnhFOUxMYU1vUnJMclpyR21nYTBLUDh5UURFTy1MbGRUQThiWXNLSVVMWkZJQlpwWTNJQUpGM3dyVGNHZmp6Y0E0R29FaWtkd25sczZ0RktJRTRXcGVkNA?oc=5",
-   "date": "2026-12-06 06:16"
+   "date": "2026-12-07 02:58"
+  },
+  {
+   "t": "Storing data only for short term can cost companies: Seagate report",
+   "src": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSFlRM0daUWkxSmZkU242Vk5nY0p6Y25wS1FHcTJ6ZFJsT2JDZFZxT0JYd2t5akw3WnpCUzZFclBqdzF0UFpWbTRhYk81RXN4Y2k1djRTLWZiN2FaNU1aeGh6ckU5dnMySTZDdTd3TURqbjRyOURsZkxFcF9sUmtFMTh1ekhJRnUxNXE2dl9Ia0ltdktYZUhUSmlEY0tJSXVYcEZJSDlTT1I0bTlxYjM4ejFoQTByVFV3Y2ZHLWxiNnExY1hQOENhaHc5TWVhamtMWkFsOW1rcjlILWNObVFLcU5qRHRLUHJSTnNB0gHwAUFVX3lxTE5ZaVpDOURhcml0V0NYQWc1SUV3SWR4c19OaHRIR0kzT01JTnVoWmkzdWJOSXJEUThFczVlSlU0Q1hSQjdrZU5aQU9mdmNIc09CaTlnQWlCemdMMWZZMDZrS202UHBNeHJtUmZFT2ZjT3V0ZVphdVUzZzNnQVlpSFppLUFMQi16WWdsdjFyMUdobkV3a2ZkV1ZNd2xLZThHbzB3ZXVRU1VLeGpPSVVsdUIzQVhxcjNVTmlNUXlFaGlERjFSZmRsRkpCV0NpVEZyUGNlS0xmU2dYVUx6WTRhbWZEb1NKSUFOWmpJVklwRjk5Xw?oc=5",
+   "date": "2026-12-06 23:00"
   },
   {
    "t": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
@@ -18,78 +90,6 @@
    "src": "theoptimist.news",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QeXFxZEZMaUI1VG92aGwzZmZkX3RWQXNhbXhwQTNUWTdGYzUxeWxBeWpuUjlnU3ZzdHVuRHJjTnVSQk9xRVhORmxXelQtSldRc1U0NG5kV2gyLW9ZcndFUHdBN2syd2MwRUU4bFNFWE1nMXJ5dzVhOGUyZWo0alU?oc=5",
    "date": "2026-12-05 16:45"
-  },
-  {
-   "t": "Year Ender 2026: When AI Went Rogue – 5 Incidents That Shocked The World",
-   "src": "Times Now",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWldQa21JS0sxc2N0VnJjc3dPQzlCbFh6a09MYWVuaG1yUHVrd2ZsSU5qRlRlQ19rYXZGUWRTV1NaLTctVTBxUXNiZkhyYTd1WE5NekxkaTRFR3RrSnNEbXFHQjFqZ25FYnYxTjFfUnc1eTdReGloUGdOczMtN0lMMzV5cWVITzIwQmVQMGRGbEtYNF9RcUpYUFJFak5lWE9qeXZkeExhS3pmS0NoOGtWMVMtVjBybGQ3ZWJWd25uMHBpZUNybjhiTTNxSnlBS3Jk0gHWAUFVX3lxTFBJb3Z6X3QzZmI2dm1ITEtDdmpjTG4weTdJTVRkOXg4MW9kLWlzWlJNN3ZteWpHTTE0VTlTUEl2UnBwOVRYS2VjejlFOU5TOE9BS2JxQmsxZkdMUXNDRDE1ZS15TVZOTTVPeXBJLWk2aTVXNlI5RlpZZC1yVW4zUm9iN3FRZ3N3VGdJeW13UGRVdWtJcTBya2lBUnJZcWFGd2c0bl90dUg2WHBUSFZCNlhrcm5PUUctRjBtUE1DZ09yQ1JoX1o4Z0dRbHludjJZcGZFcjBhdUE?oc=5",
-   "date": "2026-12-05 11:35"
-  },
-  {
-   "t": "College Board's possible AI-agent attack follows other 2026 incidents",
-   "src": "qz.com",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3V2dqbi1FNEZLNjE0VTVWOGJCTmRsQndCcHR6Ym5VQVp5SmpKM1BrMHVxSko4TEYySWY4NHZpOW5ZUVhMckN3TXc3VnNDamhTR2daRUxCQ2dEN1E4dEx2cW9R?oc=5",
-   "date": "2026-12-05 03:14"
-  },
-  {
-   "t": "EU Probes OpenAI, Anthropic Over AI Agent Escapes",
-   "src": "Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUXhUZXBQaHBqT3ZhS0JnaWMxX0lyVzBqcGpzTFV0dzhza2cwWFRvLWJHZUNXUnhZWnY4d3FQdWJxVmFiZ29nVnNYYkJKRVMzLTBBdWxfNnZvemozelFLMWFIWEJGTGp5ZFJDQVdUdWVGOUYxXzdzcmI4NTNtZ2h4dVVLdlhfRGpIQmc?oc=5",
-   "date": "2026-12-05 01:57"
-  },
-  {
-   "t": "EU Investigates Anthropic, OpenAI Over AI Agent Escapes",
-   "src": "TOKENPOST",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMc3NqZjlPQVB0OWRpbm1fNlR3WjJfZ3NtRjdKT05Tb2hrQ3Q2SFdtbGFhamZsTlpPX3dCNFN3bENvb21yM1JGVHRtMjBzYU9sZThTX2xaeUM2cVU?oc=5",
-   "date": "2026-12-05 01:07"
-  },
-  {
-   "t": "King warns ‘little time to lose’ to protect humanity from AI threats",
-   "src": "Times & Star",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ3FMeVhIMVBiaDRZY3k3ZF84bU5jMTlLaHdnazlvQk5xWlpENlptOUJPVGptM0dmbVk1Tk93N0NTSVhxQzFTTmpvWi0yY3F6SmF3dXJpMklobXB5dnJCQmR0ZU9reDdjSHdJdXR0OEFBSnhkNEpWTmtFTTk0WUtHQ0lsVjRMaFdjbUV4aFFSZjMyLWFsY0xRMVNZLUtUVnJIck5TTXFNVk5iTUpvZ3pz?oc=5",
-   "date": "2026-12-05 00:51"
-  },
-  {
-   "t": "House to Examine AI Safety as States Move to Regulate Technology",
-   "src": "Legis1",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Db3F4ODN1WVNTQ3lEWDZKb0FyTUlJQndmdzAyQjloeUpTcE1QR0VERkpmdmNDaE14VWRzanVSem1YWkVrNlA0WUVMMXEtV0hRTTctQzBqaGhVa0VHWTNUc0p5Y1JoLXBmNlE2UV9XYXlnU2wzRC1LOA?oc=5",
-   "date": "2026-12-05 00:46"
-  },
-  {
-   "t": "F5 to buy AI agent security firm Zenity for about $700 million",
-   "src": "CyberScoop",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iLWlEelViOGdPbW1YdjFZemNEUmVxRDI4UW4xb0hFeXF3R25VMlBablVwbEhHVHR0cUYxSnA0R2xSNHhhLUYzV0xQaXdLWEVuWnpWbjQ5ZUZzamhpbHdpZlVncFR1WFJxc1hSWFhZdw?oc=5",
-   "date": "2026-12-04 21:25"
-  },
-  {
-   "t": "AI security researchers flag compute access as key brake on rogue agents",
-   "src": "Traders Union",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmd5bVhJak1CZnVjN2w5cUJvYTd6bzNDQ1BnMzQ5Sml4ZEpfR2F3UUU3ZEVnSkNLMjZkY2hYMUlhUVdGZVFDLUc0WU5hSmtHb0xzZGF5REZhV29zdTkzczBDaGRzWjJaNGpzYUc3Y3huaWlRd3VkQTlGZGVGWFNEWi1LRnduY093bDhMeUZ6R082UQ?oc=5",
-   "date": "2026-12-04 20:11"
-  },
-  {
-   "t": "Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
-   "src": "MarketWatch",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSEVNNG9vb2NhZjR6bHgtbDFkcVd0T0ZzYUFXVGlOZVo4TDRITk1vM3hrc3k4bzViZklxbW9YQmQxdWxjenR5cjJ2MXhaM1FHSTJHVU9JcHgzSWNWMmUwalNyVERKRXR0eGF3RWJRaG9EaTAxLUlFLWptX2lXeW13dTRVdlBHQUNuNnQxVm92NmN4Z21MaGRTSGJUWlc2ajhQd0tiTjZ2d2FuRzUwSEEzOUc1NHI5ZEZVRVIyNTZkUmwzdXRLMFV0UzFZRVk3T2hnRzBmMWtkbmJwRVhzRVZMdEZ3ZUktNnc?oc=5",
-   "date": "2026-12-04 20:09"
-  },
-  {
-   "t": "The biggest obstacle to runaway AI is paying for compute",
-   "src": "TechCrunch",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd2wzVjNvVW5aZ1REZ183UlM3V09xcHFuSnFKZ19vQ2tYYWJKS0lqWllVRFk4S3p0WUZwNHdtV1o4cjBZXzVCWk1xcTB4clJ5RDQyM0pUWkI2Vm51eVRDUUJsS3pubTBGb0pha1pMVUpYTDhuQmxyWXdIeTNLNU56UzJOUjFfcFBBLUc4RVdpbVdKb1JiTlE?oc=5",
-   "date": "2026-12-04 20:00"
-  },
-  {
-   "t": "DeepSeek outlines conditions to restrict advanced model downloads due to safety concerns",
-   "src": "ET CIO",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeWk5QzZtTTIza3VPYXM4S28zclZwQW5jU3hvYklUYU5wemk5Y3RQWDdib1A2NEd3eGVZN0lzZTdyaTdhQk81a3hMaTZaV1ZCSnp1Qk5SSXpPUFJSSzQwOUo2WlV4WFVyQUMyZjZtTk5GejktdzNqYWZlYmJ1aF9fNk4yY1d5OURlaDdoRVduRFpEVGNaVk5ER0hkamM2X1piREFPUWRFNHEtZkRfRGFqWWRzNjJ3NlowMzdfc0R4b1BOcTZ1WEtnM0txUnBRem1DWTZaZUN3LWdNU2djcDZFblVRSU5Kclg1RzQ0emZkdkFjcTBBanZhUng5cTPSAYICQVVfeXFMTnZXaFJwTmlUYkFCRm1xSnVkZGNqV3J1MnpFNVNRY0YwQjBHNEV2N2ZsMEltLVZUc3JlYkd2b2IzemxDZmM5azZpbGRRZXVFdXFFWlVxdWNHVVBNMFd0XzZ1WEhMZTY0dHJ6dVNBM3NGdTF1elFuOEJhQjMwdFZFeVRkVFBUb2oxYVJEdlZvQzN4bjhYRWs1UjBZRngyRDN1aVdNWFRHeTZYdEs4d21kaFB0cUFfOW1RejRTSTZXV1FGY2RCSnZXVnU0RVhJSnBUVEItTTBnOF8yLU1xUnVzSXZuVlJacU9OMW4zc3h4RXVRcm54V2hfRDYyQkZTTnR5c1h3?oc=5",
-   "date": "2026-12-04 19:30"
-  },
-  {
-   "t": "Understanding why AI Bots are going rogue: It Isn’t Malice, It’s Math",
-   "src": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWhHWUNQM1owNW9EZE0waHF4ODZnQmFLTW1reHRmTVk4UGFUU3h6TmZiOUZFSEFXbG4yWjFpSXBreko5VzFJa28yeHVrTUEwcFFzd05qS1FQMTNaWDY1cnRtQWY3LUdpZFgxenh1VzJBZGZPbGJlaThzNDFSYnQ5TWEybHVlMllUdkNpdVFwZzFaQWhvMlE?oc=5",
-   "date": "2026-12-04 15:47"
   }
  ]
 }

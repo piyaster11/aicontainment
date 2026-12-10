@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-09 17:33 ICT",
+ "updated": "2026-12-10 20:51 ICT",
  "score": 6.5,
  "band": "BREACH",
  "heat": {
-  "score": 5.9,
-  "count7d": 47,
+  "score": 5.5,
+  "count7d": 44,
   "weight": 0.15,
   "full": 80,
   "src": "https://news.google.com/search?q=%28%22AI+agent%22+OR+%22AI+model%22%29+%28rogue+OR+%22shutdown+resistance%22+OR+%22self-replicating%22+OR+escaped+OR+%22sandbox+escape%22+OR+%22loss+of+control%22%29+when%3A7d"
  },
  "markets": {
-  "score": 3.3,
+  "score": 3.2,
   "weight": 0.15,
   "list": [
    {
     "q": "Rogue AIs before 2028?",
-    "p": 0.74,
+    "p": 0.727,
     "url": "https://manifold.markets/SG/rogue-ais-before-2028"
    },
    {

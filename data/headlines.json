@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-10 20:51",
+ "updated": "2026-12-11 21:23",
  "items": [
+  {
+   "t": "OpenAI Sandbox Escape Shows DNS Egress Gap",
+   "src": "news.lavx.hu",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tWTkySl9FWGxFdUZna3Awc1RDMmJEZHpfMDhteGJHNjV2YXpNdWFaN0hacHkxZTdja1FZbFVfcmJmT3FyTDFRMktWdGJrVzh0REtSZlNKb3FkLURCc1EybmtZZFFjVkdGb0kzV2x6eWhscGJRX0gwSmpOdw?oc=5",
+   "date": "2026-12-11 19:21"
+  },
+  {
+   "t": "‘There will be something happening every week’: Bill Gates warns of relentless wave of cyberattacks by 2027",
+   "src": "The Independent",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaWV3ZGV3LW9FNTlUMkRSejJVTFhJWHhkUVowTnI3b0RmT1pORF9mV2ZxaHVCQnpqNXY2STNDU0hFVEhRSWdQSmpOUWJCcG9LT0ZSWDRLTnF4NEVVZlBxSGZHOUUxLU9VNElYeEZacjBuVndHcWlqVUlPNVBHNEtNVTlkeTUyN0xMbmtj?oc=5",
+   "date": "2026-12-11 19:17"
+  },
+  {
+   "t": "HP expands Wolf Security portfolio to tackle rogue AI agents and shadow AI risks",
+   "src": "varindia",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmI2SEVfeUVQWnhrRVlhczBkdkRtZFZvOTkzVVQ2WTg4TDlHelE0N0lDZkg2LWV4R0lMTTYyTFJ0aU1hZmxUNEpWYUNvTGh3UUpFbHcwWWx5aWNYcGstdWpoLWUwazU2VVZaUTB0WW92R0pSbVVHTEZIODJ2aGZGQk9LNzBLUGY1VjZ1bl9NWmlWblg3Sk1DNHdBWDBrbFlwV2tBS2NCdm9yWXFiWEZr?oc=5",
+   "date": "2026-12-11 19:17"
+  },
+  {
+   "t": "The Race To Own The AI Agent Control Layer",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMlNtUTlEZXRCbDZLRGF6U0ZuVjFvN2VQRUpYY2liSVd3bTRWMnFqaDJSTmdUVFljdDRnMGpkVXlLZy1RTFp4Vmg0djV6NGowUGNuSTFuYV95M3ZsckF4akdfNlZJNnVFYy1UX1pselFGbUJpN0gwZHE5OTZISm5zZ195aDZoWUpFNVF3YkV0bFhqc3M?oc=5",
+   "date": "2026-12-11 18:30"
+  },
+  {
+   "t": "AI in 2026: How open-weight challenged dominance of proprietary models",
+   "src": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVDN1NXZEd0E5dnVVT0JOSzZPX25HUFNfNGR3VUpIUWdGRkg0cG5BNUZYZk1FNDVqTkxCUUMweVVKTlczeWxKdmJOUWNhcVBHMl9sUVZ1SFpLTWs4bENzdGhyQmpuMzZ4VDZWSWlDOHlXcmYtcGI5dmQzSGpiUDJSVERfN213YS1LaUVXeENsOHBQQjdfSnFZS01jZmd2NXd6NWtOeHdJTVY4R1FMaGlqWFhVcUVrd1VyNDhnN0ZUQTVtZFdyZ2dPUG9lSDV4YXc1cUdSajB0UVNFVTFCNWpSYlZfNlNoN21vT0xWRTljSdIB9AFBVV95cUxPekV0MjB2RXFlaU45Nk9jSFA5bEgzSGVpbG91dlRubTF1WVRQYkNZTFo0UnNLcElubkhXVzdUZXZYaFpmekpIWHlwa3JPUHljRGpvTUs1NTNwN2I5YTgtT0dYMmN4MGlJSlFWN3Q2ekE4YjZHQ1l1TFNGeEI2Wml5Slk1OUVpQ1RNdjBFZ1NZZGhGQjVuOXgxb0xHLU9GYmhaQkdpaXFsTmJXd3I1ODh0UlU0NXcxeExPZy1BclBDQndGMnFmWE9HcFlsZWVYVGhFcVd2a2ZYNVVWNl9Pb280NHFUR2lraWoxRWF3T25UVXF4MTNH?oc=5",
+   "date": "2026-12-11 18:24"
+  },
+  {
+   "t": "Anthropic warns it may be unable to stop AI from deploying itself",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT20tUjhvdlpkdTVkeVMwSWNmekRnZHNhX2NnSzFBTkNfWXpUbTFBX09Hb1FzQmpCWjhDWUdRbEc2N0laR1V6TnYtYmFIcktKcWxtVGozTG9IaTM1cjZCb0JvR0VRNzlFZkFjM2M0SGM1dGN4SWdVOFFEYnc3bFpZaXNGVHZUa0dkNzRNbmJrZzc2SG5ZMWxzaElZR0VyX21qbWVmc3UwVnk4SHlLeHRfOEdPLXkyWm4xZmxSempEZFgxWVh2U3JYOA?oc=5",
+   "date": "2026-12-11 10:51"
+  },
+  {
+   "t": "Harness Dec 2026: 81% Hit by AI Agent Security Incidents, 59% Face Repeat Issues",
+   "src": "CXOToday.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDBlR1R0ZVNSNXFqZVdVS2dDS3Q1bHVHcTlfQk1qYXEzQ2t1VzM0d0hPeWhZSFBxVGtzVHNONUJqOU9uUXlaWnYxa0pmSEJSQkdkMU42SEh2andseld1ZE5Mckd5X2NCVFE5Sm4tNUxWZkNvRXloT2k1ZW5oSTdSa0dQRmVtLURmYTc5ejVRbTQtdi1IS3AybWZLNGNQTDIwV050OGJiV1dhZDFfS3JXN1VB?oc=5",
+   "date": "2026-12-11 03:22"
+  },
+  {
+   "t": "Before Unleashing an AI Agent Workforce, Understand the Risks",
+   "src": "GovTech",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmVNa2VjMXdKZnFxdUJlM3VIVzlnZnMwZjNicnVwN2ZtaVQxZi10TXJrSzNXV3QxdS1mbDlNeWVOQWxOOWh6ZUcxSTFJQVoxTlVOM1ZubG1kejc2QkFmTk1HNGprSnRDSGZ3ZVZqbkZiaTdKNmhIRU1MbndVaVFYUWpoNlZhb2dtWG1KcXNnRnhydUZEcDFkTUFRSmVlRjJOYmw4N1IwVVVTMDhX?oc=5",
+   "date": "2026-12-11 00:33"
+  },
+  {
+   "t": "Banks face big bills if AI agents go rogue",
+   "src": "POLITICO.eu",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOXc5VDJGRVhod0ZtZzFEX2lJTGhWelB2RkxMaTNGdDcySWlwYkUyMW9LTUNPX0xQWVVOU2ZRMEx4cVdmeExuUUVkckNXcF9aV3R5WXlPZy1LS0hzeXV4d3pHU3luZEItWGxuWm0wajhLYzRPMjg2Xy1ZVWtGRlJULQ?oc=5",
+   "date": "2026-12-11 00:14"
+  },
+  {
+   "t": "HP launches Wolf for AI to trap rogue AI agents and stop employees’ ‘shadow AI’",
+   "src": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQblFBNUEtRWxUUnVkMkcwMWllSFIwLWdkLW9fcnZ2Sm1XSUF6OWRodWhLbEtteVYxWER4YkRkejBGX2dOVGZSUzRkTVFjNEFNeEc4Ui03eWxGYkkzNW9JaUhRbndGSGtialZHZEg2dFZlcFRDMW5TLTFvSzNPcEcwSkRWRk9zd2oyYXE1a3hoSzdSTHdINzhwN04yWm8xeVp3eS1SaGF5VjlLbXgwUFZoV3ViM3JVbTJBcThfc2c2TjloZUlROFdHRjlzV1BGUVBxcm5IczJKdEhzZ3lQclp4czNqaGx5YzJkcXdBbEI4Z2U4UdIB9wFBVV95cUxPVjVqQnEzc3ZLYzh2MmxyNVVRQkFuN0JfdFV2MWZjOXRTYlJHaUdnckZRaExhcVdYUWNyZWJvRU5mMldxWGN6RWRmZGxLSjJ5RWx3WUpUNU15ajBMOGhDTURwaE5laGZubGsxcEZtNzVxV29WLU9BNS1iTllIcmtRRmJNY1VpOExLLTJkZGZ0T1FOVmRkUnNYakxpNU9QQ19odlQwQkk3b1lHRy1Fcll5cEdUTDFSWHRhSEUxQkcweTdXLVAwN1ZUOWNseEhIMEpCbWNqSDBEbG5uQVkyTU5tTHU4Q082UUpCV0xYNkllanF0ckREVjM4?oc=5",
+   "date": "2026-12-10 23:24"
+  },
   {
    "t": "IBM finds cooperative AI peers can sway some rogue agents in game experiments",
    "src": "Superpower Daily",
@@ -15,81 +75,21 @@
   },
   {
    "t": "IBM Research Develops AI Swarms to Curb Rogue Agent Behavior",
-   "src": "blockchain.news",
+   "src": "Blockchain News",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mbEFSS0lhU2xjLWpsM3RVRUh1OU9maHEyMG9DNWdxVFFzRy1hZUF3WmRLSk1kU2lPdEdvR3JjdXBfZkh2NE1CUzhvSktqUmo1QXhkd25SUVdVWDZtY3RyWFJkc3NaelRraXFtdnpRVDA?oc=5",
    "date": "2026-12-10 20:00"
   },
   {
-   "t": "Zenity Labs Research Reveals How a Rogue AI Agent Swarm Abused Public Web Services to Escape Its Sandbox",
-   "src": "TMCnet",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5V19PZEhMVjBsZlA5dE9UOXBLdHhjcW90elY4YlRtRTZ4NlF1ZGgtYkxlRnFmSnVDdk9SUHlqeEZ3cDZzQTY2ZVI5a3RNZjRTaVNPX0wyQUxuaU9BdGhHQw?oc=5",
-   "date": "2026-12-10 18:21"
+   "t": "Anthropic’s Unreleased AI Model Tries To Hide Its Thoughts From Researchers Using A “Secret Language,” Raising Fresh AI Safety Concerns",
+   "src": "Wccftech",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOHg4NjJTZ0o1X29Rd3F3SVhtd3NVQnFsajB5UEplY04zRl9ld2VCSmVOZXdjcExpS0xzNXZEcUZmNVZYUnpyeVgweFF3Ri1XREFIMWxPX2lHX0xOQ2MyR0xfanBzanpySWgxYXVTQnl6ZDJWamg3d3VZZnkzTFdPQ3ZUcEptUm5ZMXdTQmJKVFBRTkZ6MENydDJYa3lnZjJiV3c5dDVJbEUtUWtMY2NiMzRlMjZXRUZTdTVLTGdWOEZLUVdQTWxRWFAzQ3Bhdm5jYWpWOWNhNk1jMXJablN1WlRaNkRwMG5O0gHuAUFVX3lxTE9EUDhVWWhoYzk4cVYtV3NkdTVuTll1T2NfRFdnOGpQYW10czJhanktanpqRlFNalh5OHF3UzdaOHpad0wxZl93eXVxTU5Eb19TZ29meE5HcUdiSlk1Vm9vUDdTaHJHM3V2SUJtN3RKbHlLNnVLLWg3SmE1TjEtN2sxRzlNWE5Rd3VyWmw1OWpPYl9PaG1rZUR5WEdxU2I3cEE5ZzBsR2NBSGhPRThneFJZd0J0QUppbGFIYTdBaExuam1CWmtMaHhsWDkzNEJ0TEtGQVYzbkF4cXBWV0FsVHFlNEp5eVgzUG1HRjF1Q2c?oc=5",
+   "date": "2026-12-10 19:26"
   },
   {
    "t": "HP Expands Wolf Security With AI Agent and Printer Threat Protection",
    "src": "SMEStreet",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUXBJMHhpcjhiMWRmQV9GYkNEWXZLVHFWd2ZLbl9CSFBLT2pIN0ZkV29QUmZDeVBFZ2Y3RmdyNGp5RDBIVjdka0J3M3BtRHg2c3FsRVd5ZUFFQXdTQ0cxZjBOeDdjZ2RVTjZnM2M2SHlkcTdYTnAybkd3LUZpWC1lNDNITWJUSlhjNDNWdV9VbXRiY1BXQU5n0gGXAUFVX3lxTFBRcEkweGlyOGIxZGZBX0ZiQ0RZdktUcVZ3ZktuX0JIUEtPakg3RmRXb1BSZkN5UEVnZjdGZ3I0anlEMEhWN2RrQnczcG1EeDZzcWxFV3llQUVBd1NDRzFmME54N2NnZFVONmczYzZIeWRxN1hOcDJuR3ctRmlYLWU0M0hNYlRKWGM0M1Z1X1VtdGJjUFdBTmc?oc=5",
    "date": "2026-12-10 18:04"
-  },
-  {
-   "t": "AI scams, rogue agents and printer hacks: HP's security warning",
-   "src": "GadgetGuy",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ3d2SEFDYlI5OUxPWUZYdkxRNE9OS2lQNTFFTW1abWFzWHVQa1JKd3NBWnh6eWF2amxGSUNKeTc5d0RSMUxmMVFPbnktdV96dlVBSXhvREg2a2tXV2N2Wm5Hdkx1QWM5QzNBZEVXQVJKREx6amg2UE85U1cyLWVEUGc4RHdxc1FyMHlYVC02LUYyZmZIWFZVamtCYWk?oc=5",
-   "date": "2026-12-10 14:05"
-  },
-  {
-   "t": "HP Launches HP Wolf for AI to Contain Rogue Agents and Shine a Light on Shadow AI",
-   "src": "Quantisnow",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMUpEVTlXQ2htOVVVSjFHcXRxM055ZWJlM253VXJoNmtVZFNvRVpUSE5LeHBkY3A2NUIyRWw2ajhfeTduQUExU21oUHItdWE2Wml1eU1UUzN5UFg5YXNVdzVqSDdNbWZXTzMzdFpEQVBuUE9lcE1qYXNJSlVRWnkxV3NsSlk0MUQ4eWxNc3Z4SldnaDVqVkE1UA?oc=5",
-   "date": "2026-12-10 01:54"
-  },
-  {
-   "t": "HP Inc. announces HP Wolf for AI",
-   "src": "TipRanks",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMDc2TmtYaERQZGI4NGM1WWxHbkJHX2JRMnBnQzFZTVNLSGV3NVZHcmlWRkx6VXpTVXR0SmtBdE4zd2FZUG81R0Q5NHk5WUVHZmtobTh3VUQ0SGpsZk96aWE5TVU4Z0NTNmtWOXd5SVZiUUkwWjVwUUVCOHpUYUJBOGgyQzBPZ2E4?oc=5",
-   "date": "2026-12-10 01:50"
-  },
-  {
-   "t": "Anthropic prohibits AI model Claude from breaking encryption",
-   "src": "upi",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHF2TmxkRDFpSWRKdFBBRTdDbnhJVXlVeWNrbjEwUVRMcGZIRmY4REMyZGY3c0VOYU12RTFvMTZJbWJCa3hOVk1Zb05FYWtmaVZsejJhZS10aTlkQlRzdzUtOE85VzBEam9GdjhxSG5lb3FlMG93ZEVwU29MMXV6R3N6em9IUVpUb1NGWTNfaVlKTUJQSFhmS2R1N1Z2Y2NJTjcwWjJVNGhDN0JpT3diQzZ3UE05d9IBuwFBVV95cUxQRTMtM1ZHYWtSYUFQc0pLajZNQ2RiekFVOTJ0VWVzdnU5SkFjNjFFQ0tRQUtJMVg4ZkM4Q0RPR3E4aGNOLU0ycWMzMWdvbXpfUmVvTl9uUU9lRGxNVzRLOFBGT3Mta0JJMkFhMG5Yd2xrTXdKRW9sLVpDLVVVZ1FMcXdCR1l6bldQTlhhaXVNRmFYdHZuQW9YWVg2eVlFREMycUZaRUFnSmZmZ0RBWTduQ2tlNXZnR3owMFNN?oc=5",
-   "date": "2026-12-09 23:09"
-  },
-  {
-   "t": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-   "src": "Dark Reading",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT2xOTW56WTJ4NUdHcjFFNUhOdkNZRXl0clp6SjRoUXVBbS0wME5PUHY1Nzc1TEhBQTBRTGlJelh3eDZxdzh4V1RlUlVwOVE0eHZ3WlVqUUVPWlVGbW5FNEpPcjlUSjdDYWJsYlF5UnJRWmIwTmlybWpDS3lxVW54VDd1S19Jc0k3NXh2dGJXZlRWdEw1?oc=5",
-   "date": "2026-12-09 22:59"
-  },
-  {
-   "t": "What if your Photoshop AI agent ends civilization as we know it?",
-   "src": "Fast Company",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQkk5bV8tRjJxRW1hWm4zVlRNbnUxWkVSekNXNHpzM0MyYjE0eWRENlNveVl5a2p5eUpHU0tUWENlcy14QVFkTDhLLWotUnZ0WEtmeXBoNnhjektfdlZEaWc0blBiSno5Nm90NW0yQm1FMG9hNlFnQUVMOC1wZlR4LWZjWE83c0xaTndxcmdpbFgzSzJXeXNvbGFFTFpISkU0VkE?oc=5",
-   "date": "2026-12-09 18:01"
-  },
-  {
-   "t": "Meta Launches Muse Ember 1.1 AI Model With Better Performance, 43% Lower Costs",
-   "src": "Free Press Journal",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb21qX3VBNmFvai01Mnk2X3JFN19UaFJqdXJqSXBhcXdXQUZ3MEowaFA0emQzX0VoNG5KRHFRejFycnVfcXpwZnFZVHBUMlh5YmRMQkJndnA3WE9ZajEyb09kMGdaX1ViT0NNRjJXSlRsdFlmeU1RTUtJdVJPc1NHaEtDMFJjWUtESFBkYzBpajM2OUp2ZWhIQW1jRGppWGtmLUp2SXF4bjhpNDg0R0UtRzZEOFZHa2PSAbcBQVVfeXFMTm9tal91QTZhb2otNTJ5Nl9yRTdfVGhSanVyaklwYXF3V0FGdzBKMGhQNHpkM19FaDRuSkRxUXoxcnJ1X3F6cGZxWVRwVDJYeWJkTEJCZ3ZwN1hPWWoxMm9PZDBnWl9VYk9DTUYyV0pUbHRZZnlNUU1LSXVST3NTR2hLQzBSY1lLREhQZGMwaWozNjlKdmVoSEFtY0RqaVhrZi1KdklxeG44aTQ4NEdFLUc2RDhWR2tj?oc=5",
-   "date": "2026-12-09 16:57"
-  },
-  {
-   "t": "Hackers Hijack OpenCode AI Agent to Steal Browser Data in ClickFix Attacks on Crypto Users",
-   "src": "CyberSecurityNews",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Zd0hVSGsyczZ0MEU0RENiZEt1cjkzM1IycU9UMHJiVXJNREhqR0ZoS0hWOExfTzJBZUJpcWJYOVlDUnI1Zlg1eXBfVHhXZmRqNlpFX1ZKTzVvMWtWWmZCNUNZeDNsUG5oTWhPOXJ0UjLSAXZBVV95cUxNLV9CbldLVERTeVV5X2hjWm0xcFlmOG85NWtiQWF2ejJ2UEw2eHUxaTBldkVBM1NEVklfa0lsNWhYOC1BSnN0VFVNdHpRRkh0NjJmQlg1NnJDTEVyUld3QUhuM1hCRXdVdWxXanZGMjBfU1hmaGxB?oc=5",
-   "date": "2026-12-09 16:47"
-  },
-  {
-   "t": "OpenAI models help Zscaler teams uncover potential attack paths",
-   "src": "StockTitan",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWG9VRW9KNktQWnNtODdBeTJTNUJKeGo2SHZZTkloOHplSEpsMDZuN2Rha3BGaTRONDF5RU5fcDB5YlpCRXNjaTJpd2U0TWZ5ZE9FZGF0OVBndFFwSV9XQTRpWlNJX2RCc3JoVTR2YlhMcGNlQXBjdjJlNFlVNTd0RXVsNUJyTVJ1SDJzcFdwZnJ4dl9FQjE4cWRqYXpYdjgwaFU4c0pUVEpKdw?oc=5",
-   "date": "2026-12-09 15:01"
-  },
-  {
-   "t": "WhatsApp SIM-binding rule: What UAE residents using Indian numbers need to know",
-   "src": "Firstpost",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZnhKMmgxR1p5SHFKMlozelV3ZFhWLTBvUGlxNXZIc01IbnBMMDVkb2NmZFhocEkxZWVoSWF6b3hPR3J3bkNuWFFoQWVZWXFYVGFXVmFZbzdxdkFOUzJYWm10cmFiY19OV01YTEVCTHkzaWR6Z1E2MHQ5Rm5kNDZqUHNvVDNkODhGQmQyQ2hKRDlrQm1vNU9jOEZCUjFHRE5oNmJJUzdJeUJCbHV4UFlsM0JUWHNWemFsdjRWdkdzajNPbmc5U1HSAcYBQVVfeXFMUGZ4SjJoMUdaeUhxSjJaM3pVd2RYVi0wb1BpcTV2SHNNSG5wTDA1ZG9jZmRYaHBJMWVlaElhem94T0dyd25DblhRaEFlWVlxWFRhV1ZhWW83cXZBTlMyWFptdHJhYmNfTldNWExFQkx5M2lkemdRNjB0OUZuZDQ2alBzb1QzZDg4RkJkMkNoSkQ5a0JtbzVPYzhGQlIxR0ROaDZiSVM3SXlCQmx1eFBZbDNCVFhzVnphbHY0VnZHc2ozT25nOVNR?oc=5",
-   "date": "2026-12-09 13:49"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12 21:14",
+ "updated": "2026-12-13 19:37",
  "items": [
   {
-   "t": "Could a rogue AI agent pick a target and steal its data on its own?",
+   "t": "Could a rogue AI agent steal data without a human hacker controlling it?",
    "src": "Interesting Engineering",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2REYnZfY1BkR2MtZ0ozSGdmWk00QVFRRFZpNVJqS3VOaTBzMjlRWTNob2NOSTlLVU5XamRIcWJTYU90Wl9qQ2Ftelh2TllCbmVSZFhELWhSVlJndWVjbjlDZUg4MGRGd1M1WWMya2NnVkl1MEZRTkRCOE1DYW9qbmVhRFQzTm1BMi1RZGRRTlBhOWFYeG0xZ1RLUG1nNXZUdzQtQ0hXR0psUUhzREZ3SFFNRVp2VjlBb0E?oc=5",
    "date": "2026-12-12 20:11"
@@ -26,6 +26,12 @@
    "date": "2026-12-12 03:55"
   },
   {
+   "t": "Cybersecurity Expert: Put AI Agent Governance on Your January Agenda",
+   "src": "Virtualization Review",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWRyRFMzVzczUVNlQzlJX1hpaGVnS255QkFPVnNna0pOVm1COFlYcHdYN3pwbXEtaGc0d2FtV0d2ZENSeDkzWndWeUF1b281R2h5aklXZzB4TWhoT25Ed3ZiX2VqTEtMYkJURXNNU1ZBYU5zNmZvcWlUSFpjSG8td1F5Y0lhMVRDcFlYTDg3b0QwRGJUY1h0d2dQclpvOFJmaGl6Sktaa3ZBU3VyZkxHX0twSmNhX1VpLVB5Vk11TlE1Z28?oc=5",
+   "date": "2026-12-12 03:35"
+  },
+  {
    "t": "ANT Stock Forecast: Anthropic Stock Rises Amid News of an AI Model Escaping Its Sandbox During a Test",
    "src": "TipRanks",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYUdETV9aT3dsNVFHdkM2ZWlKSXBYbGtaVTNvX3c0d1JEa3VzVk96dmpUeU1zU0txdFlubWRGYTZxcXJBSEVuRFp2ZHVyNG5abm02UFI0MUJ3aVVKM1lhamdvN3daT0VpNmtFOUlHVVMxeXlaTDB5aVBaX0RCNXV6bVhSeFU2NmMtdVd6Z0VlbzY1aFJISGRnMVp4MmlyMVpCSGFMUURsVndHdV9WU2l6WUYtSXA2Q3dDMUpTZTEtNkctckVnWTFDaFBn?oc=5",
@@ -39,7 +45,7 @@
   },
   {
    "t": "Anthropic Says AI Self-Deployment Risk Could Limit Its Control",
-   "src": "MENAFN.com",
+   "src": "Mena FN",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVVBMbHZmaC1DNjVyWkMzd0dfTmpFTzRudUpOWTZOWHRTUXRyRjYySW1KY1BKN1UxT2lJV2xZU0VfT3FVVnBTNzdsVmtCOFNQZU1xYmk0S1FoTjQ5TS1ZbjdCSWJ5R1EtbDcySW8wVkxVVWx1ancyNUkwVG5VclQyQ0d1RVppbk5ZekVvR3c2WUFwRlRrTE5V?oc=5",
    "date": "2026-12-12 00:00"
   },
@@ -80,16 +86,10 @@
    "date": "2026-12-11 18:24"
   },
   {
-   "t": "Organizations face shift to human-in-command AI models in 2027",
-   "src": "TechGig",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZVZ6ZkhSSHBlV0tZTlQ3V1R3b3lMX21nZXl2bnVLek9uNnpOYk1ka0JUTmZEU0JaaWJ1LTlGRGl3aWh4Wi14SENyWjdTTWluVEpzVXRhM1REdVNjcEk1c2I4TnE3T3gzRTg4RFoyTTNORkxMMXlXRS1kN25pcUhXVGUxOUtWc21SSjFUMVpBUkwwbzZJZmtMQjFIdVlBSXo3VGfSAacBQVVfeXFMTjhXUTB1WFNHT1dseEM0OWxQZXkzNTFNZTRIMWhXdVZJeFFUamw1THAtOXlwMkhuY25kbjE3T2g0cnBTM3N5bnhxeE9RTFFRM2ZyZUxlNE5IbEhpYkpSald3cWNibEtjdVFoXy1mX0ktOEd3a202NjBMdi1SV2lUZHZoUVlYVzNVN1hNX3hYYmhXVXNwUTh5TkNJZjROb2VKaFA2RzhoX28?oc=5",
-   "date": "2026-12-11 12:35"
-  },
-  {
-   "t": "Anthropic warns it may be unable to stop AI from deploying itself",
-   "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT20tUjhvdlpkdTVkeVMwSWNmekRnZHNhX2NnSzFBTkNfWXpUbTFBX09Hb1FzQmpCWjhDWUdRbEc2N0laR1V6TnYtYmFIcktKcWxtVGozTG9IaTM1cjZCb0JvR0VRNzlFZkFjM2M0SGM1dGN4SWdVOFFEYnc3bFpZaXNGVHZUa0dkNzRNbmJrZzc2SG5ZMWxzaElZR0VyX21qbWVmc3UwVnk4SHlLeHRfOEdPLXkyWm4xZmxSempEZFgxWVh2U3JYOA?oc=5",
-   "date": "2026-12-11 10:51"
+   "t": "Hacker says posted documents of royals, world leaders in immigration breach",
+   "src": "Digital Journal",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjl0MTNhbkVGaEtzcGlvaTkxTU02eDhjMzB6bVpaSkNvMjFLajJGWFNSLU9vck1UU01vS0EtMHZqQUJRLUZfQjhONVY5Rkc3c1JoeDBodnJXVF90Z2VaalRtaURIdm5NQVNzSDlRc0ZvamVzbHRVdFhhUnZQWElMM3JXZXFkdl9UVWRIT0ZMS3QtTjZtNEVHbTFXbkdRRnl5R1oyTUpJOFB2ZjZOQkVvVHhCbmU?oc=5",
+   "date": "2026-12-11 18:20"
   }
  ]
 }

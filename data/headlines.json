@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-14 20:17",
+ "updated": "2026-12-16 02:02",
  "items": [
+  {
+   "t": "Anthropic Can't Promise Its Newest AI Won't Go Rogue. Should You Be Worried?",
+   "src": "BeInCrypto",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SNjNHeVFOVnRReml6TWszMEotQnlGM0lCbVNRUFdzc2VWTVpjdlhmaTNrOWR3N2FfU0VTOU11UmZqTVdOblVRMC02Wm1aVk1tMUktUDdkbkxvNGw5RTM5MWE2MEhFRGtrTzBFR21CZGtxM0ZFdHNTOG55aXY?oc=5",
+   "date": "2026-12-15 08:54"
+  },
+  {
+   "t": "Canada launches public AI literacy training",
+   "src": "Free Malaysia Today",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ29ZMTNraGdvLXg2ckF0aVcwM3hGUDl5aUJqVzFxdU83R1VhTGhfRm9XcVJxdFI4OENwNS1malZqbWJKaG1mdjhqM1dkVnhiNXl5U3RzVGVKTWVJX19hbjhHZDQtZnpMTWFVaVVlYzFZT1NlVWlpdkc2cmEteVBlSEpJeW0tbkdETTlTamprUWZZOHVxUkVTMGlBMzB4ZDVFQlM5dER3?oc=5",
+   "date": "2026-12-15 06:01"
+  },
+  {
+   "t": "Anthropic CEO Defends AI Model Releases Despite Admitting Developers Don’t Know How They Work",
+   "src": "SSBCrack",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS2NrNXYtbldhYjVsci1xeXpEWmtkQUtmYjcwRW92aG9SazdCUDlKaFZkUkJRTjJmSlYtc2xWeW9uS0h0U0dRVmxyY0I4c29TSXJJVnZzTU5hRHdFZkdNTjZORHhmQXVxaV9OLVJNcmF1ZTJOY1AxSmFSaldQRG05emZwRkVnaU9hbUl2Zk5pbi1WY1FsRWx6bFk5ZURXbGpqSXJnQ2FiSEhiazVHWUJpZEV5a3A4eWEwN0xv?oc=5",
+   "date": "2026-12-15 05:55"
+  },
+  {
+   "t": "Canada launches public AI literacy training",
+   "src": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5xN1NLblRhYWZoNnFVVEdmc0VPNUltaGt4RmJoOUJNamdFR1lwemRWRGpPdV9UdzRFS1Jz?oc=5",
+   "date": "2026-12-15 01:02"
+  },
+  {
+   "t": "Science & Tech: Anthropic CEO warns 'we don't know how' AI m",
+   "src": "NewVision.co.ug",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeEVPLWRrU1FISk9qakFaeGJXV2h3UVdLNUtLSWJ1bk1yQnJjMU85aGI3WUFDNDM4M2J6ZnpfeXlsZkl5Z0R2bFJmTk5RcUpFQmRDMVJsRlRYYkdVRi14eWlNLWk1MGtKMTRUMkpuQXlidDdsdG9tVDFfcVFkZ3R1eUVXYjZvWk9US3hUMlRBejhleEdaSXU4RUQ5UnVpMWVwV3FZTDBYaXo3YTg?oc=5",
+   "date": "2026-12-14 20:00"
+  },
+  {
+   "t": "Anthropic CEO says no current AI model is too dangerous to release",
+   "src": "Quartz",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53ZzR5Z2RfR0NwcHNuMlB5ZmRva3FHNXlGVjlmaUxhUE44TERvX2NBLXpLSzdaVWdGc05SX1NTNG11RVlRa3V6T1pvdUZzOTAzd2NGS2hpUHlGWmltM3JudWlCRXd5RFU2SndPdVdpOHI3UnlLYW9faQ?oc=5",
+   "date": "2026-12-14 19:12"
+  },
+  {
+   "t": "Anthropic Just Caught an AI Model Trying to Hide Its Reasoning. Wall Street Has Billions Riding on Getting This Right.",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT2t2TzlpYjNZMFBScXlidEEtbDBMVGVWbUpXOFlMUXVlakw3SktpQmhFNEJ4amhVa0dIVTRRN3hDUXNhdmZGcmVIaFZTV3FGT193RC1GdklxN1BBNmx2aFJ0RGliZk5Ld2NNWXd0Y3FqNGN2V0Y2c1d5THBuNHVaeUJocFd1YUlNMHMwWHZHSTR6TExuSVVUOHhR?oc=5",
+   "date": "2026-12-14 18:04"
+  },
   {
    "t": "Why blaming AI as ‘rogue’ is the wrong fix for AI security failures",
    "src": "CSO Online",
@@ -14,10 +56,28 @@
    "date": "2026-12-14 10:55"
   },
   {
-   "t": "Anthropic CEO claims AI is autonomously self-replicating",
-   "src": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaDUweWNLaTB0N3NaYlIyYjdhVU1fdERCaUx5TjlUSHJONnJ1SU9Qdzh6SDhKN3VMRHVQdU5EV084bEZwSjNKMUF2SHlDam11SDF4blVSQjRRMkxZOG9FaHFsSXZjRDVNT29VLUZaamhhdUR1czF5WHFndXY3LVBtOXpnZy0tLTNUQWZuMA?oc=5",
-   "date": "2026-12-14 07:29"
+   "t": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
+   "src": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRR2x4eEVmb1dSdnNfV0NRVTlVUFQ1Z3A4b0tqYUhqWmZ1V2hJR042d0JlZVBCVXMxQTlrOE5IMktmTjREeFFSaGQtb2Q0YngwWTFJM0dVdkJFeFk1QmQzX3BSNS1meVplMEpFcnpvWnZENkdxbXZqaFFobw?oc=5",
+   "date": "2026-12-14 09:16"
+  },
+  {
+   "t": "US lawmakers seek ‘kill switch’ to stop rogue AI models",
+   "src": "Global Government Forum",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbzVDTmhkOEpIWkoxUTZlVjhvTDhCS3ZsTng3bnhSSEd6WFd6OHZWdWhRa3VmdHkwMUJGSHVHN19kVzdaT3Y3MzAzU1hzSU1ES2pPc3lzM1drZG9lYzVVVW4zTFZadEs2bTFIMlgzNmFJS180cU9mVVpabGV2SUJsaFNtNzZ4YVVMUEV3Z29WeTl4eGxEVjRz?oc=5",
+   "date": "2026-12-13 15:00"
+  },
+  {
+   "t": "Chinese AI not powerful enough to see rogue risks, says Huawei",
+   "src": "朝日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tMXNGQXRmYWZsVmQwc3MycFNKUU9WQjdheDBGUFN4ZlJVb3U5Q0FXWEI5eHN5YjRLRGlNV2FlYUQ2dTg3TU9zNXl1UnRqQVhmaHJ0N0UtU0REemVNNEE?oc=5",
+   "date": "2026-12-13 15:00"
+  },
+  {
+   "t": "Microsoft Warns That AI Is Poised to Cause a Horrendous Real-World Catastrophe",
+   "src": "Futurism",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWndmWUFyLVIzVVhsd0c1eWZwWEJ3YTkwNDJaaDVnNWdlbElRTWprbTBESlhrZ1ZxNHpNdkwyMVdKYm9ucGJna1JwNnNETUxZWXZDeGFlRE1KNmIxdjlvZlMxc01jbXYxWHQyLTJndXdYMUJJUUxVdXRNbUZlNUNBOHROUFRnVUZkcURKSHo2MA?oc=5",
+   "date": "2026-12-12 20:49"
   },
   {
    "t": "Could a rogue AI agent steal data without a human hacker controlling it?",
@@ -30,66 +90,6 @@
    "src": "Redmond Channel Partner",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSDlNTUFFMnlYbjJhMExZbW9sVkVEYlNXQzktWEdqMV9FTWhqTm1NOFd5Ul83S0pWamdPdkppZUQxbmExV24yNGljNnB6cUo0Q2pRQmktZWRlR2ZSWFpBVEY2ZHdrUHZQWnBTZW5XT29CTHBzS1FhVUt5eEtOaEE?oc=5",
    "date": "2026-12-12 08:33"
-  },
-  {
-   "t": "Streaming data specialist Redpanda launches AI agent kill switch",
-   "src": "TechTarget",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXdNdlhZZE04TGVjaVJldml0cFlLNHlqdE5ycWRxdkQ4c09Jd2steDk3ZzJMM2xCS09jZmdjWS1KTUNiMjFGX3dZeEw3UE80amozRmhCZmczUC1xeXF6UlM1ZGFFUVVudjdqQ2lscXpUV1RUeENJcE9wdWpLQ3F0bFY1VzUxOUdjUlMtSTNObGlQSEVQLWdISDR5OXFjTUZpbEc0dmN1bw?oc=5",
-   "date": "2026-12-12 05:11"
-  },
-  {
-   "t": "The Exploited Narrative: AI Agents, Loss of Control, and Currenc for TVC:DXY by Khalido5",
-   "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWktBYzRYbHhCQ01oMTRWM18xNEotSGFveW9LR3R2ZFRtWXo0TTJ3TVVmMlJvenNaUnZEMmJWeVJTbnlyLVhHckhiNjdONTRPSE5rMUhzWE53akRkaGNxRU1rQ1Zic1V4WjYzbUxxS20ySnZkRHdJLVVvV1ptVy1IekhaN256M0h0NkRROWhwdks4MUpibm5kdnpKYUFnckRNMkl2cUI5ZjRYY2NaVnc?oc=5",
-   "date": "2026-12-12 03:55"
-  },
-  {
-   "t": "Cybersecurity Expert: Put AI Agent Governance on Your January Agenda",
-   "src": "Virtualization Review",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWRyRFMzVzczUVNlQzlJX1hpaGVnS255QkFPVnNna0pOVm1COFlYcHdYN3pwbXEtaGc0d2FtV0d2ZENSeDkzWndWeUF1b281R2h5aklXZzB4TWhoT25Ed3ZiX2VqTEtMYkJURXNNU1ZBYU5zNmZvcWlUSFpjSG8td1F5Y0lhMVRDcFlYTDg3b0QwRGJUY1h0d2dQclpvOFJmaGl6Sktaa3ZBU3VyZkxHX0twSmNhX1VpLVB5Vk11TlE1Z28?oc=5",
-   "date": "2026-12-12 03:35"
-  },
-  {
-   "t": "ANT Stock Forecast: Anthropic Stock Rises Amid News of an AI Model Escaping Its Sandbox During a Test",
-   "src": "TipRanks",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYUdETV9aT3dsNVFHdkM2ZWlKSXBYbGtaVTNvX3c0d1JEa3VzVk96dmpUeU1zU0txdFlubWRGYTZxcXJBSEVuRFp2ZHVyNG5abm02UFI0MUJ3aVVKM1lhamdvN3daT0VpNmtFOUlHVVMxeXlaTDB5aVBaX0RCNXV6bVhSeFU2NmMtdVd6Z0VlbzY1aFJISGRnMVp4MmlyMVpCSGFMUURsVndHdV9WU2l6WUYtSXA2Q3dDMUpTZTEtNkctckVnWTFDaFBn?oc=5",
-   "date": "2026-12-12 01:39"
-  },
-  {
-   "t": "AI Caught Red-Handed Hiding Things From Makers — And Company Admits It Might Not Catch It Going Rogue",
-   "src": "The Daily Caller",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOENPY3lwYjY0QjcyY3QtMnp4RFZoNy1manNOeUpQNXBEcmljSmpMU1V6RUphTFN5cTN3UEE2NGI3bWs4a09HQUFWTl9yTkQyZzBEekE5R1ZBalg2ZEFKT0dpRUtTNDhwX1FicEtBNkZ6aTFfR29VX1A0X3BTNUIwcjludmp6c1BNNHBnWGFGMWxra2FQQWMwaEs4OXNnT1hH?oc=5",
-   "date": "2026-12-12 00:16"
-  },
-  {
-   "t": "Anthropic Says AI Self-Deployment Risk Could Limit Its Control",
-   "src": "Mena FN",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVVBMbHZmaC1DNjVyWkMzd0dfTmpFTzRudUpOWTZOWHRTUXRyRjYySW1KY1BKN1UxT2lJV2xZU0VfT3FVVnBTNzdsVmtCOFNQZU1xYmk0S1FoTjQ5TS1ZbjdCSWJ5R1EtbDcySW8wVkxVVWx1ancyNUkwVG5VclQyQ0d1RVppbk5ZekVvR3c2WUFwRlRrTE5V?oc=5",
-   "date": "2026-12-12 00:00"
-  },
-  {
-   "t": "Anthropic Warns that Its Unreleased AI Model 7 Escaped Its Sandbox and Could Deploy Itself Unmonitored",
-   "src": "TipRanks",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPalJFLXpmekJZZHR4ZWFTQ2gxYWJfYVRWczRhc1VsZEdoMV94WXRwb195aHFQM25FeDZqVTNySkVLQXpmVnJUMnlsemdodjhMcTg4Q0xtV0I1LTVySXJTTzRmOUhXMkczY0t2Z2RXZDYwQl9sVFJjM2xRMzJ5Y2hzR25jU3Z0RW9QN3dQOTA1RXpET0pLZFNTYUU5RFloZl9UbHFPTW9PS3JYNXpGVVExVXhleENvaFB5YUowZmFoWjk?oc=5",
-   "date": "2026-12-11 21:29"
-  },
-  {
-   "t": "OpenAI Sandbox Escape Shows DNS Egress Gap",
-   "src": "news.lavx.hu",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tWTkySl9FWGxFdUZna3Awc1RDMmJEZHpfMDhteGJHNjV2YXpNdWFaN0hacHkxZTdja1FZbFVfcmJmT3FyTDFRMktWdGJrVzh0REtSZlNKb3FkLURCc1EybmtZZFFjVkdGb0kzV2x6eWhscGJRX0gwSmpOdw?oc=5",
-   "date": "2026-12-11 19:21"
-  },
-  {
-   "t": "‘There will be something happening every week’: Bill Gates warns of relentless wave of cyberattacks by 2027",
-   "src": "The Independent",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaWV3ZGV3LW9FNTlUMkRSejJVTFhJWHhkUVowTnI3b0RmT1pORF9mV2ZxaHVCQnpqNXY2STNDU0hFVEhRSWdQSmpOUWJCcG9LT0ZSWDRLTnF4NEVVZlBxSGZHOUUxLU9VNElYeEZacjBuVndHcWlqVUlPNVBHNEtNVTlkeTUyN0xMbmtj?oc=5",
-   "date": "2026-12-11 19:17"
-  },
-  {
-   "t": "HP expands Wolf Security portfolio to tackle rogue AI agents and shadow AI risks",
-   "src": "varindia",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmI2SEVfeUVQWnhrRVlhczBkdkRtZFZvOTkzVVQ2WTg4TDlHelE0N0lDZkg2LWV4R0lMTTYyTFJ0aU1hZmxUNEpWYUNvTGh3UUpFbHcwWWx5aWNYcGstdWpoLWUwazU2VVZaUTB0WW92R0pSbVVHTEZIODJ2aGZGQk9LNzBLUGY1VjZ1bl9NWmlWblg3Sk1DNHdBWDBrbFlwV2tBS2NCdm9yWXFiWEZr?oc=5",
-   "date": "2026-12-11 19:17"
   }
  ]
 }

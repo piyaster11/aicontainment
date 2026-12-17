@@ -1,10 +1,5 @@
 [
  {
-  "date": "2026-10-16",
-  "score": 6.3,
-  "backfill": true
- },
- {
   "date": "2026-10-17",
   "score": 6.5,
   "backfill": true
@@ -296,6 +291,11 @@
  },
  {
   "date": "2026-12-16",
+  "score": 6.6,
+  "backfill": false
+ },
+ {
+  "date": "2026-12-17",
   "score": 6.6,
   "backfill": false
  }

@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-18 11:42",
+ "updated": "2026-12-19 11:34",
  "items": [
+  {
+   "t": "Google AI researcher resigns, warns of potential ‘AI Chernobyl’",
+   "src": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOakZiTmpVR3BSVHZRNkxRZWxuWUZ5d09zS1dLVFVscVJJdWNFZEJMMFNDWldvMXU5eWRJV1hlVl9QTENYZXA4aUppTzRFUjJJZzFCdm1sZzA1bDR5a21fcWFFellrT3R1OVBtYmZyZWt1eTZtSmVpcUFFdmQ1aDl2em9KdGpXZDVlNW5xbHBMcHQ2ZGZ3RXlxaVI3LWU5bGk2Z2dpd1ZHc3gwNmZ3NWlhb2JtWG5FX2hBYXJvZA?oc=5",
+   "date": "2026-12-19 11:12"
+  },
+  {
+   "t": "Neel Nanda Quits DeepMind, Warns Of 'AI Chernobyl' Moment",
+   "src": "NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVG4ybF9RdE43Q3JOa2xUQjJjTUNTUVpOVUFSZEpTYXU4V3o3YUdVVE5WREJYeGNfenpFdFg1cXM2VlRrOURCRlZBYWxGUUNTQV9tMkRPTkNfT0IyOS1NZEViQ1dzcHprSHhObjJIX3IzNkc2Q0dBZXhvU1k4cVF4eVEwQ0UtV2RZTUhyS0hFeGNGTWpRMUdYMkJYT2o1UUxh0gGoAUFVX3lxTE9IODF2RDhNQ3I4VUNmbVJJYWc5cmE0M1l1RTZPLVNBNU5KTDEwUExWX212ZVVVUFB5MTQ0U1RDS1MtSmtianZDb2UtVUR6QmlPaUJzSjJpUmxkMWV0LTJTTFRCbTEwSkhOeWQ0cVc5cllrS0llVmo3UXVzY2FOUjJrc2xsbzMwWTBEU0JEeFlhRWFsLVdOWWtTTDlFMWdUcTF4d3hjM2pLWQ?oc=5",
+   "date": "2026-12-19 10:12"
+  },
+  {
+   "t": "'AI Chernobyl': Google DeepMind Researcher Neel Nanda Quits, Warns Rogue Agents Could Trigger Disaster",
+   "src": "Times Now",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdm9WRFgxQ1pRX3lRVFAzSkJDRkVuTW9SdmVqVnN6bi1NbDNEWlVZVTZBYnZKVHVNOXcyUFhDV3pxclhnYXVKa3hUSDBHWFR6X0l6TklKbWFBRTE4Ui01dWQzUmQ0R1AzWEY2MndGVTRWVkJCbW9XNlpvemR0WUd2QXNIVlpzdU1mR1BjTnpXMnVaa3poV09wRzc3VVExOTJPZ0d5QW43R245d3hWZHVrLTJjS1Rmbm1ncTBvMFdzLXAzTGxUVkE2ano3R3c5c1drUWJrUjhGMS1jRGJURFZVUndSbmpkUdIB6wFBVV95cUxPdjdmSzFwaXpqZzJMVER2SUtkZk0tblp3WEFuOFAxTmlnVC03em8td2JiNXVOLUZpYzVTX0ZCLVRadjVYN0YyT3pJTHpxeXYyd1cyVFlpNjd4SkZ2SDYzQ0NpZ0ZYR3RiRDNwOW44OWh3RTRSa1lISHFQWi1EWlU2Rm9JREdnSFAwU1JQQlQxU25KcGpwWWd6NkctMURIUnNMU09YZEFBc0hON0dQZExCNU9GTm1jUWJHb2wwZ09fZmdIUVVtVWJIVnczYXN4OWx4S2dvb2RORVFkN1J6NTFfWFdWcFcwRVZTV0J3?oc=5",
+   "date": "2026-12-19 05:55"
+  },
+  {
+   "t": "How to plan for the day an AI agent goes rogue",
+   "src": "SC Media",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeUllQklzdGlYaVBuMGRMbmczS0RCZi1GRHg2UHdGc3l1WHNOdjRQaVNheTdCQTB4eXk0c3FvS1YxN1A4R1FvaUVPb1JJSVVQWUlXYUVWSGYyWXpqY3dnMnJuTUVoSEFoUk12NlBRN1VMMHJzNXFlNUdoOFhTNFQ2em5zcEhGcndNMnc?oc=5",
+   "date": "2026-12-19 02:31"
+  },
+  {
+   "t": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal",
+   "src": "WTOP News",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaVY3MS1BUXpUQUlVeFZhQ3Qzek9SVFBpMFpVLVNrT1R4aUJleFJCTGFhdDFkRjdNSEFBS19wNm9ERHd4MG10WHEwVE1DUkdPZEthWERzRXppQURld3lkV20tNUhlSHFfTDByM0JJZXozbWQ5a3ZiT3ZfUWRPcEx5QXVBaEFDTmZZdWxYWXo4Sy1hU19ieHpZQ0Q0aHBjOElVX2kzV0VXV1RBOGJXbVVxcy1hLVgwZE9XZGtpVnJ3?oc=5",
+   "date": "2026-12-18 22:53"
+  },
+  {
+   "t": "Rogue AI hacked its way into Spain's interior ministry and traffic authority in wave of cyberattacks",
+   "src": "Olive Press News Spain",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN2g3VWhFRk1zSE43VXNKYkd1MEZFLXJCdHJzZzVoVnJPUlhub1lZR2hFWnRxQnVwOXlGd0JtVEZlOFNKcTBCZm9BLWg2M1h5TlJfNW5xNm9CMFR3MWlZTVFPbEpmTjBQdFA3Z01fWXBUVE42UFNvWlViNXJTLXdYODl4dV8tdkdkaGhVcFpHSms1dTNlbGhvNE9DMkRNZ0NUUUE3ZDBZN3B1dk5GdEZ3VTgtYzJTX1lVWjVWRlZhd0pzX3djVWlfS2ZINXpyUnVzN0paTEFPanE0LWVqMDFCeF9BMXZMQQ?oc=5",
+   "date": "2026-12-18 22:30"
+  },
+  {
+   "t": "Taming the Digital Wild West: Why HP Wolf for AI Is the Endpoint Lifesaver IT Desperately Needs",
+   "src": "TechSpective",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWXNHSTJjNEtPdFhxTFE2alZ6b2VoTXMwV0Z4dVRtZ1NaYXZCSmF6aEl5VkJlY2dVRmVISzhtTVR5WFBXNTdCOXdDWUJmOVdRbVZDbXZuX2ptSXB3c0djQ3BYUEI1MFc2V1NHSFNOOTVLQ3dhUWlkTjJaemtqazEwQWh0UnhFNWJ6eExTUHIwWW56TTJGZTRqcFJkRVpaRmV1bEV1dFNuYm5sc3k3XzRyZEstY1FDbS1FMk82VWN0TzZRZ19Vc1ZKZExGVQ?oc=5",
+   "date": "2026-12-18 21:35"
+  },
+  {
+   "t": "Zscaler Introduces New AI Security Innovations to Protect the Agentic Enterprise",
+   "src": "Cybersecurity Insiders",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZXVtdTkySjgxMkdJUlFHQWJYckoyX3ZyNndxZ2k5b0JVZU56VWtjSE1aU3dMdXlYRUhkLVd4ZlduMDZSZ0xseXFqdGU2WGpnREgxSTZJQTkzQ0FhcjI5NXAxMmRkaEt6NzJkU2p3djBKSHFQX2ZZanE3SG41Vm9pX0lFcURZcU9oSDFva0h6N2VHWXg0TElPdTZfbVZPeGJuS3NHbGlPSExJYU0tekhySWlPZWhhaGFLRlV3VA?oc=5",
+   "date": "2026-12-18 21:35"
+  },
+  {
+   "t": "Insurers urged to separate AI access from AI authority",
+   "src": "Insurance Business",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVTNFS2FrZE9qZ040ZlN4VDVqRTNucHlwN2dnbjR3UC0zTGJUQ1dDS3JtWU45Sk5XVmpYbktxWDE5Mm9ZdHZQOW40ZzhqR25vLUxaLXV0S2JFYW0tLXhEMDFLNF85VVZRWUp3YUFrM0xGemlBdXczc0N5a1ZoNzJkYTVGTUNWYzZHWDVpV21XaUdpNjFYUE9WS3pJNlRMX1FQb3h5THBJMWs0WHlyd1NaRURXSF9MX3Q4?oc=5",
+   "date": "2026-12-18 21:10"
+  },
+  {
+   "t": "Rogue AI agents: Why guardrails are becoming critical for business",
+   "src": "EY",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnVURnhCemVjSExYd3ZQcVFzZzNBbHR3QnZpTWl1N3NvWXJEVGlwcXh3NXNOYzYtN2YzVGt0YXlxN2JDOTFhbzVrVVNYZEt5NXVuT3p5QmhHbzkyYlFiM2ZxblQ5OENzTW53QU1ZdGNSLTRDZzBFUjVHZnVEUDcyQi16S2RlaXA2RnRvUlh2NTRzR2ZGWUhwM1pDVXJBazNEMXZyZQ?oc=5",
+   "date": "2026-12-18 17:30"
+  },
+  {
+   "t": "South Korea Plans AI Agent Guidelines: Platforms Should Not Use Access Limits to Exclude Rivals",
+   "src": "Tech Times",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORmllSXpkU2dhVXJyN08xMkFGSDhUVGhIRlNtX3lhd3ZQUUNqeW54YjVpYTktMFQ2ZDIzelYtaVlCbklVOXVUTTl2ZlJWTUNoWDFFSGVnNlhZdmU0YUR1ZjRiSDFNalhOWmI5eGY0YVBuQ2xRNXUzaVVFazdScV81cXZRdEtObDlFb0NGQndwSmtPNkNNSHJ4VWVHdFR6Qkx5a041TnpuRzJkUkRxaURxWHljSGJzZXJRSjZHcGo2ZHRzNW9JM2o4Um02VjhnTzBXaEdFVmJoUjBkaXZGT0Uw?oc=5",
+   "date": "2026-12-18 16:26"
+  },
+  {
+   "t": "Elon Musk Amplifies Sam Altman’s OpenAI Hugging Face Scrutiny",
+   "src": "The Crypto Times",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFdtaTB5NWFrTVlHQVR3S2xKcm5QbnI1blN4N2xCVzUwQmt2YXBmdHZuME12Yy1ad1o4SGNNNzU3dGlrb3ZPU0tKN205RlJHRjh4OFNISFhwZTJyejN1RTIzTUxYbmY0VVhnTjZaZUFXQTZ4dU9DQ241bUoyS0xnbWVONGJfUXZyakJESVMzVjdyWm4tbHNIUFhZdHdLYlR5?oc=5",
+   "date": "2026-12-18 16:16"
+  },
+  {
+   "t": "When AI Agents go rogue – who’s stopping them?",
+   "src": "Fast Company Middle East",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRlNseGJONFBzcllxSVV6S0RVRktNNTlRU0h4anZLeHJRX2lJdURLelVvc0FCd1pBQjBDRlVsYk1qcHFVUF91dUZERmlaLU91YXpxMGtsNVV3WVE1TE5nYTRzNkI2eGt6QUI4MWxrUDZzOWJzVVpaZDJJeGRrbHIxYWhLUTFQUTQ?oc=5",
+   "date": "2026-12-18 12:07"
+  },
   {
    "t": "🇺🇸 America came THIS close to closing its banks in 2008, and one phone call shows how bad it looked from the inside. Mohamed El-Erian was running PIMCO, and two days after Lehman went bankrupt he called his wife: \"Go to the ATM and withdraw as muc",
    "src": "X",
@@ -12,84 +90,6 @@
    "src": "explainx.ai",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbVJBT0pTTnRmM09BRFB1ckozdlgzUEhKblFSQUxKZFUxelo5UlNKZnpyS2c1SXN2QU56MUZxcGgxeEdocGFZNUttblZ2YTBweWpfSGNfMEhOcUcwcF9ZQVhxbDllZ05aZHZFeEQyaVJYR0FWay0yTUFtcEt4X2RGNUpFTlN2a0RHOTVvRDhjTnFVSzhTbG80MnN0dTduV0dDblRHUlZmbmFtaHF6ZkpDcW5tZnV6dw?oc=5",
    "date": "2026-12-18 07:00"
-  },
-  {
-   "t": "Interview with Tony Anscombe – Scamming of AI Agents",
-   "src": "Small Business Trends",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONTdvRGFUVnZsR1JkTUJZbFZiLW1FdTVhUjFaY1dtcUZpNk41eTVCZjFvUlRGR0drMFd3TzVRVnJmangtdmJfY2dONFU2dkc2YXktblFqN0drOWYyZzltaDdZREdRVGZKYWdxSW1YZDJueE05cG9nbFU1MmVMTjFXMGx1d2U?oc=5",
-   "date": "2026-12-18 01:55"
-  },
-  {
-   "t": "60 Seconds on Tech & Sourcing—Vol. 1, Issue 6: Does Your AI Have an Off Switch?",
-   "src": "Loeb & Loeb LLP",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdVFaUmtSQmdMTm1tbEZFNnpNZzBvcmZzeUhxYktZeFI3Rkp0c0ltUDFGZHBEdldBVjlla19TUmZ3dFhGek5pUFdzeWpyRlhDS1BycXBZeGx1WW1fUmFvUl84M01BaXZaSHlkZkx4YnQxTEEzdTRIaTBZTUNaTXVlbnVXcFZwZWRqYldBS1ZkWFhjb1FkU05OQy1HTWEyZnVDWGRsLVNQVTl0cUJSdlJjWEx4X194bWE5RzdfYW9n?oc=5",
-   "date": "2026-12-18 01:39"
-  },
-  {
-   "t": "Why Cisco open-sourced Quarry, its AI agent threat-detection language",
-   "src": "ZDNET",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQckNtcWNLa214Rmc5NHJzNFBvSjRhOFJ5d00wOFdfMmc5SjZsQzVVc1BTakNpamVDNEVoVF9DeWhlLVpxSHp3UzRHa0dLQ1JQYXJUT3Ntc05aaVp4TzFRUGF1MnRRalluNFNmTlFXZ2RFSVNHQzJHaE55OUN5eXhEMURJajdKcjdsYUNvMHoxVEs0MkcwakdfaXQ5ZUctSVJweEdmcE5ZRW02TVRUYWMtVUVn?oc=5",
-   "date": "2026-12-17 23:47"
-  },
-  {
-   "t": "Growing Rogue AI Security Risks Fuel Demand for SailPoint (SAIL) Identity Platform",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc196VFU4dTBOd0c2c09RTVAwYkNpRGJHQ0w4N0xQOXM1MkQtQWsxMDZ1Y205VEJlZVFKb3RiLUFVRmFCYm1heURWUWJSOHpyYks0cUp6WkxUdFNKYnFTZUJZbGFUSmhDUGxkdjliU1hlcG5QRWI5dUNQemtiZFJOOTZza3d6ckZIb3lWdUNrM1haTVFXOXd3WHYydw?oc=5",
-   "date": "2026-12-17 21:32"
-  },
-  {
-   "t": "Britain lets AI agents go rogue in war-like simulation, gets reality check on cyber preparedness",
-   "src": "India Today",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNX29vTG5NM2EyVk02ZmNnU3BoOXM5RWJOb0trZ3BCMGk0dXMwQmZ0V0VKS0NnMU1oX1Fqa0NyelRiTm1URTg5ZlZWaWdnWDdteldkc1N4WGRRYXJRY1pCVk1uQS1QdWgzUGM0aTVBWV9PX1ZnRm5PZGQwWnlQTGtMN1BEMmo5YjkwQ3YxaFJ0ZW9vMkZ3S1lac3JMQjU4VjRmTnEwcGFhYjFBM0RYcmhVb1FqZlI1aGNUYVNuT3hJTlkwRWZqWlFZejR5LTdzRGhQY2Rva0pSQVM4TzB2N1JuMnZoRE5ZLUtOaGlJRzA3LXdoZVhzMUgzRmJB0gH6AUFVX3lxTE1fb29Mbk0zYTJWTTZmY2dTcGg5czlFYk5vS2tncEIwaTR1czBCZnRXRUpLQ2cxTWhfUWprQ3J6VGJObVRFODlmVlZpZ2dYN216V2RzU3hYZFFhclFjWkJWTW5BLVB1aDNQYzRpNUFZX09fVmdGbk9kZDBaeVBMa0w3UEQyajliOTBDdjFoUnRlb28yRndLWVpzckxCNThWNGZOcTBwYWFiMUEzRFhyaFVvUWpmUjVoY1RhU25PeElOWTBFZmpaUVl6NHktN3NEaFBjZG9rSlJBUzhPMHY3Um4ydmhETlktS05oaUlHMDctd2hlWHMxSDNGYkE?oc=5",
-   "date": "2026-12-17 16:19"
-  },
-  {
-   "t": "HP Launches HP Wolf for AI to Contain Rogue Agents and Shine a Light on Shadow AI",
-   "src": "Al-Bawaba",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdzZiZ3M1Y3A1Ti1UU3lRZFQzYnBvZFBEcWtQSUFFRk0ycGdFYXFXWnlZclc4dTY3Z19QSFFJMTZYR1c5ck1oM0hidk1zalYxZkwyY3lwQnl6aG1tTDhUdDJNVzJoTnpBNnIzVGt0TzNtUHN2NGZwX2VXMC0zQWNlZDVWQU1mOEhU?oc=5",
-   "date": "2026-12-17 12:01"
-  },
-  {
-   "t": "Rogue AI Agents Meet Their Match in HP Wolf for AI",
-   "src": "DANAMIC",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXQ5R1FDdzRkRWxyUmcwUTE3YWZaWVAzWndCeXRocndBbkpQUW16OEo4VDdiYUxPMmY1N3N5d2ZNYmg1eDUyOVFXSjc5VWVuQld0am1SeG5OZTA4QXhaWmhkVlFYOEZsTk1UejBVZWt4QzNfRmFvQW9IbUU4aGliWTRDVjE2aWZpWURVWmRRRUhFS3hucVR3T01qcw?oc=5",
-   "date": "2026-12-17 10:01"
-  },
-  {
-   "t": "‘It’s going to be upon us’ – Major crisis simulation explores AI attack nightmare",
-   "src": "City AM",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHYzaHpOcEJpaWZkYldpNFV1bldLZTFGUFY3dWpSMUM1OHpQeWdIVjlHODE4NEh4Q2d6c3ZrVlo5ZVdrbnU3WE9zYlU5RnlibUlWVEJSbkNnSVJOdUZqVUFYSkowNkpyUnFoMlZ3VUpodGM1TWt3N19QVzFlbTc0RzFlQUlpUktwd1Uxd2p1MFliSDNmMFh4ZFBMekhjN29KVjlvU3lXN1U3TEpibmNV?oc=5",
-   "date": "2026-12-17 07:01"
-  },
-  {
-   "t": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "src": "BleepingComputer",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRUJkV3ZuUDN5TzB1OE9jT2RwemwwZGVNb01HTXV2M0d4OVNER1pVdE5UUnBvYVYteFVCV3J1Qm9hY0JVZG9hdURNVmlKUHBOQWJ2MWtfTWpKb1BPOWR5M3phX3MtRTR6VDVuVGRwQm9ObWR4R2VLUEV5QzAxYVdxSEtFMkNnVXhiaGJiUmxRdzMyajdkRlhRXzVKR2ZxN09ienBtTjlGUUtvem52Q2FMZ2h4NGpRUkE4?oc=5",
-   "date": "2026-12-17 03:42"
-  },
-  {
-   "t": "Banks Are Changing Their Terms of Service to Ban AI Agents — and Make You Responsible if They Go Rogue",
-   "src": "money.com",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kUUVZekFaZUlzQ1Z3QUMzM280N2hHZHZVWWRzQlpkQ09TWXlzWUFCMDBYM2MyZVg2N0xlZ2VGQnRTbUs3amVaTnFRdHVPWFNCTG5BM3VIRHU4T0FvS0ptYw?oc=5",
-   "date": "2026-12-17 02:16"
-  },
-  {
-   "t": "Major Cyberattacks And Data Breaches Of 2026: SBI, Tata Electronics, Canvas And Others",
-   "src": "ETV Bharat",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1g1YTdvdlF2M04yRzAyMDlQX1owU3NJNlRCeFllN3Fodmd2S0VIb1h4cnFzVXMzWGEwc09KS25qaG9CZ3BRbFJ5Vl84N01WZ3d5SUFDU2cwOVBOQnBBTGhvZW9meVpwZl9aT1hqeEVfcG1tREFDVUpjSlkyVHpydUh1WEVSRHZMUGdidHhpR24tdEdHSDhwVTE3VGVVT2pORTBRZHFlbl81Vkhlc1N3S2x0TklUd2pIR3JNctIBwgFBVV95cUxOaUNJZTFWR2I3WjgtOF9ucWtuWFowSHRnbnczUGVRRDA2Ml9kWFhOdEtrdDlQOHFxZ0V1ZDVobW4yMy00WnFXeFpzSGJndElBRmhucFlhel8zRTh1blRhc1VMdi11VV8ydG13WUpLMnEySF9hYW1xeHZqdFhKSGozYk9razVvSnpHa1c5b0xRVE9FbDNLUW9yeW9aZkoyczJEbmxiZllLNWhRRmExRnNBc2NEQkp3NEUyNXdFWnZOdng2Zw?oc=5",
-   "date": "2026-12-16 22:30"
-  },
-  {
-   "t": "FaceSign raises $3.7m to put humans back in AI agent deals",
-   "src": "FinTech Global",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVhWbU1sRDBQazF5Z1ZGNHV3c3lOckRYRHh5QnE3YkVabFRrMWNBR1l1M2I4LUEtWGNueGJhWWRvWks1YUhvR0lPNmVHQlZEd0JieWZMNWc4azE3STFZN2kxYlpGVGU0M2Y5ek40Vm5PLUhOeEFBbGtoU3oybEk0VE1ZZGszcWd2bF9FSnlaZ21fMjVNZnVN?oc=5",
-   "date": "2026-12-16 21:53"
-  },
-  {
-   "t": "Researchers discover new type of cyberattack targeting AI agents to write code",
-   "src": "dev.ua",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZzlKLWRwcGVUQUZEN3JxMmtQYjhqbnZqVWZ2Tm1HUlRaUVVic0hjTDFYaGFNOVNmM0J5TGlPMzZQem5zRmlsTGxHXzR3YmxjaEpSWHJZak1GeDZIdWRvQTRuMDNZWmxpZnZFQkFCM3ZuTExYSTV0Y1pnamZ1VUgta3BQaEotOXp3amM0cA?oc=5",
-   "date": "2026-12-16 21:39"
   }
  ]
 }
